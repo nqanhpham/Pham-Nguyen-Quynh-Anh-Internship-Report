@@ -8,7 +8,7 @@ pre: " <b> 4. </b> "
 
 Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là nhứng món quà và những khoảnh khắc rất tuyệt vời.
 
-### [Event 1](4.1-Event1/)
+### [Sự kiện 1: AWS Cloud & AI Day 2026: HCMC Watch Party](4.1-Event1/)
 &emsp;**Tên sự kiện:** AWS Cloud & AI Day 2026: HCMC Watch Party  
 
 &emsp;**Ngày & Giờ:** Cả ngày (Xem trực tuyến Watch Party & thảo luận), ngày 29 tháng 09 năm 2026  
@@ -19,7 +19,7 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 ---
 
-### [Event 2](4.2-Event2/)
+### [Sự kiện 2: First Cloud AI Journey Meetup](4.2-Event2/)
 &emsp;**Tên sự kiện:** First Cloud AI Journey Meetup
 
 &emsp;**Ngày & Giờ:** 09:00 – 12:00, ngày 24 tháng 10 năm 2026
@@ -30,7 +30,7 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 ---
 
-### [Event 3](4.3-Event3/)
+### [Sự kiện 3: Navigating the Future of Cloud & AI in Vietnam](4.3-Event3/)
 &emsp;**Tên sự kiện:** Navigating the Future of Cloud & AI in Vietnam
 
 &emsp;**Ngày & Giờ:** Ngày 02 tháng 10 năm 2026
