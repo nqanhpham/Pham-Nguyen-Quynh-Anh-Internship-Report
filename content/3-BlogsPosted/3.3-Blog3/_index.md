@@ -39,11 +39,9 @@ The post combines all four capabilities into a unified reference architecture:
 
 Personal takeaway: the quality of an AI NPC or agent experience in games depends heavily on durable, consistent state persistence—not just on the AI model itself.
 
-...Image...
+![Leveling Up AI-Powered Game Backends with New Amazon DynamoDB Features](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/3-blogsposted/3.3-blog3/AmazonDynamoDB.png)
 
 - **Source:** Level up your AI-powered game backend with Amazon DynamoDB new features — Naveen Kantamneni, Jackie Jiang, AWS for Games Blog (October 21, 2026): https://aws.amazon.com/blogs/gametech/level-up-your-ai-powered-game-backend-with-amazon-dynamodb-new-features/
-
-...Guide...
 
 `#AWS` `#FCAJ` `#AmazonDynamoDB` `#AWSforGames` `#GameDev` `#GenerativeAI` `#AIAgents` `#LangGraph` `#SageMakerLakehouse` `#ZeroETL`
 
