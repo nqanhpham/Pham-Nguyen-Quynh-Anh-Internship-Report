@@ -1,23 +1,18 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-29
 weight: 1
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “AWS Cloud & AI Day 2026: HCMC Watch Party”
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Theo dõi bài phát biểu chính (keynote) và các phiên chia sẻ của AWS Cloud & AI Day 2026 thông qua buổi Watch Party tại Thành phố Hồ Chí Minh do cộng đồng AWS Study Group tổ chức
+- Khám phá các xu hướng nổi bật về Agentic AI, nền tảng dữ liệu và chiến lược hiện đại hóa hạ tầng đám mây cho doanh nghiệp
+- Trao đổi góc nhìn thực tế với các lập trình viên (builders), nhà phát triển và Solution Architects về việc đưa AI Agents từ bản thử nghiệm (POC) vào vận hành thực tế (production) cũng như tối ưu hóa chi phí đám mây
 
 ### Danh Sách Diễn Giả
 
@@ -27,99 +22,68 @@ pre: " <b> 4.1. </b> "
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Không khí sự kiện & Cộng đồng
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Tham gia buổi Watch Party tại văn phòng AWS ở Thành phố Hồ Chí Minh do cộng đồng **AWS Study Group** tổ chức thay vì tham dự trực tiếp sự kiện tại Hà Nội
+- Căn phòng chật kín **hơn 300 anh em kỹ thuật (builders)** dành trọn một ngày để học hỏi và thảo luận
+- Không khí giờ nghỉ giải lao vô cùng sôi nổi khi mọi người lập tức quay sang trao đổi về các chủ đề trong phiên keynote và chia sẻ góc nhìn cá nhân
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Ba thông điệp cốt lõi từ phiên Keynote
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- **Sự trỗi dậy của Agentic AI**: AI đang vượt ra khỏi giới hạn chỉ trả lời câu lệnh (prompt) để tự động thực thi các quy trình làm việc nhiều bước
+- **Tầm quan trọng thiết yếu của nền tảng dữ liệu vững chắc**: Đóng vai trò là điều kiện tiên quyết để ứng dụng AI vào thực tế
+- **Hiện đại hóa hạ tầng đám mây doanh nghiệp**: Các chiến lược tiếp cận nhằm hiện đại hóa nền tảng đám mây để đáp ứng quy mô vận hành thực tế
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Giá trị thực tiễn từ các phiên thảo luận bàn tròn (Roundtable)
 
-#### Domain-Driven Design (DDD)
+- **Thực tế từ POC đến Production**: Các Solution Architects và lập trình viên đã chia sẻ thẳng thắn về những rào cản thực tế khi đưa một AI Agent từ bản thử nghiệm (POC) lên môi trường vận hành chính thức (production)
+- **Tối ưu hóa chi phí đám mây thực tế**: Các chiến lược thực tiễn giúp kiểm soát và tối ưu hóa chi phí sử dụng đám mây
+- **Góc nhìn từ người làm thực tế giá trị hơn slide thuyết trình**: Việc lắng nghe những người trực tiếp triển khai phân tích các hệ thống thực tế mang lại nhiều bài học sâu sắc hơn hẳn việc chỉ đọc slide
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### Bài học chính
 
-#### Event-Driven Architecture
+#### Tư duy kỹ thuật & Vận hành thực tế
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- **Một bản demo chạy được mới chỉ là vạch xuất phát**: Có một khoảng cách vận hành rất lớn giữa một AI Agent chạy trên máy cá nhân và một hệ thống vận hành ổn định trong môi trường production
+- **Dữ liệu quyết định giới hạn năng lực của AI**: Dữ liệu nằm rải rác và quy tắc đặt tên thiếu nhất quán sẽ làm giảm hiệu quả của mô hình bất kể có nâng cấp mô hình hay không
+- **Chi phí là một yếu tố kiến trúc**: Những kỹ sư nghiêm túc luôn ước tính và đưa yếu tố chi phí vào ngay từ bước vẽ sơ đồ kiến trúc thay vì coi hóa đơn cuối tháng là việc tính sau
 
-#### Compute Evolution
+#### Học hỏi cùng cộng đồng
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- **Trải nghiệm chung giúp ghi nhớ sâu hơn**: Cùng xem một phiên keynote bên cạnh cộng đồng kỹ thuật địa phương biến việc theo dõi thụ động thành quá trình học hỏi chủ động từ đồng nghiệp
+- **Giá trị của việc chủ động bắt chuyện**: Những cuộc trò chuyện cởi mở trong giờ giải lao mang lại góc nhìn thực tế mà việc tự đọc tài liệu ở nhà không thể có được
 
-#### Amazon Q Developer
+### Áp dụng vào công việc
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Gia cố dự án AI Agent cá nhân**: Bổ sung ghi nhật ký (logging) để theo dõi hành động của agent, siết chặt quyền truy cập theo nguyên tắc **đặc quyền tối thiểu (least privilege)**, và thiết lập giám sát (monitoring) để phát hiện lỗi của agent
+- **Chuẩn hóa dữ liệu dự án trước tiên**: Hợp nhất các tệp dữ liệu đang nằm rải rác và áp dụng quy tắc đặt tên nhất quán ngay trong tuần này trước khi nâng cấp mô hình
+- **Rèn luyện thói quen ước tính chi phí**: Ước tính chi phí đám mây cho mọi dự án—kể cả các dự án học tập và dự án phụ—ngay từ giai đoạn thiết kế, sau đó đối chiếu với mức sử dụng thực tế sau 30 ngày
+- **Chủ động kết nối tại các sự kiện sắp tới**: Vượt qua sự e dè để bắt chuyện, đặt mục tiêu làm quen với ít nhất hai người bạn mới tại mỗi sự kiện và giữ liên lạc sau đó
 
-### Những Gì Học Được
+### Trải nghiệm sự kiện
 
-#### Tư Duy Thiết Kế
+Tham dự buổi **“AWS Cloud & AI Day 2026: HCMC Watch Party”** giúp tôi vừa nắm bắt kịp thời định hướng của ngành, vừa tạo ra sự thay đổi thiết thực trong cách tôi xây dựng hệ thống và học tập. Những trải nghiệm nổi bật bao gồm:
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Học hỏi từ những người làm thực tế và Solution Architects
+- Các phiên keynote giúp làm rõ cách **Agentic AI**, **mức độ sẵn sàng của dữ liệu** và **hiện đại hóa đám mây** gắn kết với nhau khi doanh nghiệp triển khai thực tế.
+- Các phiên thảo luận bàn tròn mang đến góc nhìn thẳng thắn từ các kỹ sư và Solution Architects về **những rào cản khi triển khai lên production** cũng như **tối ưu hóa chi phí**.
 
-#### Kiến Trúc Kỹ Thuật
+#### Chiêm nghiệm về kỹ thuật và kiến trúc
+- Rà soát lại dự án AI Agent cá nhân dựa trên ba trụ cột cốt lõi: **logging**, **dữ liệu** và **chi phí**.
+- Nhận thấy sự cần thiết phải triển khai **phân quyền tối thiểu (least-privilege)**, truy vết hành động và giám sát lỗi trước khi coi một bản thử nghiệm cục bộ là sẵn sàng cho môi trường thực tế.
+- Ưu tiên dọn dẹp và chuẩn hóa bộ dữ liệu trước khi thử nghiệm các mô hình mạnh hơn.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+#### Kết nối và thảo luận
+- Vượt qua sự ngại ngùng ban đầu để trò chuyện với những người tham dự ngồi cạnh đã mở ra những trao đổi giá trị về quy trình làm việc đám mây thực tế.
+- Củng cố nhận thức rằng việc tham gia một cộng đồng công nghệ địa phương như **AWS Study Group** giúp đẩy nhanh tốc độ học hỏi hiệu quả hơn nhiều so với việc tự học một mình.
 
 #### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+- Độ tin cậy, bảo mật và giám sát là những bước bắt buộc phải có sau khi làm cho bản demo ban đầu chạy được.
+- Dữ liệu sạch và được chuẩn hóa là nền tảng cho hành vi hiệu quả của AI.
+- Thiết kế với tư duy kiểm soát chi phí ngay từ ngày đầu giúp tránh những bất ngờ về hóa đơn ngoài ý muốn.
 
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+#### Một số hình ảnh sự kiện
+![AWS Cloud & AI Day 2026: HCMC Watch Party - Ảnh 1](CD.jpg)
+![AWS Cloud & AI Day 2026: HCMC Watch Party - Ảnh 2](CD1.jpg)
+
+> Nhìn chung, buổi Watch Party tại TP.HCM không chỉ giúp tôi bắt kịp xu hướng phát triển của đám mây và AI mà còn định hình lại tư duy của tôi về sự sẵn sàng cho môi trường production, nền tảng dữ liệu, chi phí kiến trúc và tinh thần học hỏi từ cộng đồng.

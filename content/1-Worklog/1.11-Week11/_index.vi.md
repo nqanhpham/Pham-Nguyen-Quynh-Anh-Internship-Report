@@ -1,59 +1,54 @@
 ---
 title: "Worklog Tuần 11"
-date: 2024-01-01
+date: 2026-11-23
 weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững kiến thức nền tảng về container và Docker.
+* Hiểu rõ chức năng của Amazon Elastic Container Registry (Amazon ECR) và Amazon Elastic Container Service (Amazon ECS).
+* Thực hành đóng gói (build), lưu trữ và khởi chạy các ứng dụng dạng container trên AWS.
+* Hiểu lý do container mang lại nhiều lợi ích khi triển khai ứng dụng trên đám mây.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Ôn tập lại các chủ đề về Serverless Computing từ tuần trước.<br>- Tìm hiểu kiến thức cơ bản về container và Docker.<br>- Nghiên cứu sự khác biệt giữa máy ảo (virtual machines) và container. | 23/11/2026 | 23/11/2026 | https://000068.awsstudygroup.com/ |
+| 3 | - Cài đặt Docker và thực hành các câu lệnh Docker cơ bản.<br>- Xây dựng Docker Images bằng Dockerfiles.<br>- Thực hành tạo và chạy container trên máy cục bộ (local machine). | 24/11/2026 | 24/11/2026 | https://000068.awsstudygroup.com/1-install-docker/ |
+| 4 | - Tìm hiểu cách thức hoạt động của Amazon Elastic Container Registry (Amazon ECR).<br>- Thiết lập một kho lưu trữ container riêng tư (private container repository).<br>- Tải lên (upload) Docker Images từ máy cục bộ lên Amazon ECR. | 25/11/2026 | 25/11/2026 | https://000068.awsstudygroup.com/2-amazon-ecr/ |
+| 5 | - Tìm hiểu cách thức hoạt động của Amazon Elastic Container Service (Amazon ECS).<br>- Thiết lập ECS Cluster, Task Definition và Service.<br>- Khởi chạy một ứng dụng dạng container bằng Amazon ECS. | 26/11/2026 | 26/11/2026 | https://000068.awsstudygroup.com/3-amazon-ecs/ |
+| 6 | - Kiểm tra kỹ để đảm bảo ứng dụng dạng container đã khởi chạy đúng cách.<br>- Theo dõi trạng thái container và khắc phục các lỗi thiết lập hoặc triển khai.<br>- Tổng hợp ghi chú trong tuần và hoàn thành bài lab thực hành Tuần 11. | 27/11/2026 | 27/11/2026 | https://000068.awsstudygroup.com/4-clean-up/ |
 
 
 ### Kết quả đạt được tuần 11:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Hiểu được cách thức hoạt động của container và lý do chúng thường tối ưu hơn so với máy ảo truyền thống trong việc triển khai ứng dụng.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Nắm được các thành phần cốt lõi của Docker, bao gồm:
+  * Docker Images
+  * Docker Containers
+  * Dockerfiles
+  * Docker Hub
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Xây dựng thành công các Docker Images và chạy ứng dụng dạng container trên máy cục bộ.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Nắm được cách thiết lập và quản lý các kho lưu trữ container riêng tư bằng Amazon Elastic Container Registry (Amazon ECR).
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Tải lên thành công các Docker Images lên Amazon ECR để lưu trữ và tổ chức trên đám mây.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+* Hiểu rõ cấu trúc của Amazon Elastic Container Service (Amazon ECS) và cách dịch vụ này vận hành ứng dụng, bao gồm:
+  * ECS Cluster
+  * Task Definition
+  * Service
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Khởi chạy thành công ứng dụng dạng container trên Amazon ECS và kiểm tra để đảm bảo dịch vụ vận hành mượt mà.
 
+* Tích lũy kinh nghiệm thực tế trong việc theo dõi quá trình khởi chạy container và xử lý các lỗi thiết lập phổ biến.
+
+* Hoàn thành toàn bộ các bài lab thực hành về Docker, Amazon ECR và Amazon ECS trong lộ trình học tập Cloud Journey.
+
+* Xây dựng nền tảng vững chắc để vận hành các ứng dụng dạng container có khả năng mở rộng và sẵn sàng cho việc phát triển ứng dụng chuẩn đám mây (cloud-native) hiện đại.
 

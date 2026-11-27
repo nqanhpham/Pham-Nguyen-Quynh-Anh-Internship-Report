@@ -1,125 +1,82 @@
 ---
 title: "Event 2"
-date: 2024-01-01
+date: 2026-10-24
 weight: 1
 chapter: false
-pre: " <b> 4.2. </b> "
+pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “First Cloud AI Journey Meetup at Bitexco”
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Tham dự buổi meetup "First Cloud AI Journey" tại tầng 26 tòa nhà Bitexco Financial Tower để học hỏi từ các Tech Leads và kỹ sư đang làm việc thực tế
+- Khám phá các kiến trúc vận hành thực tế (production) cho Cloud và AI Agents qua năm phiên chia sẻ chuyên sâu liên tiếp
+- Tìm hiểu các chiến lược thực tiễn về rào chắn bảo mật AI (guardrails), quản lý bộ nhớ và token, cũng như đưa bảo mật vào sớm trong quy trình làm việc đám mây
 
 ### Danh Sách Diễn Giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Kiệt Trần** – Revve AI
+- **Long Huỳnh** – Styl Solution   
+- **Thịnh Nguyễn** – Styl Solution
+- **Xuân An** - Leader AWS Student Builder Group HCMUTE
+- **Khoa Kiều** - Tech Lead ACB 
+- **Nghi Danh** - AWS Community Builder
 
-### Nội Dung Nổi Bật
+### Tổng quan sự kiện
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+Sáng thứ Bảy ngày 24 tháng 10, tôi lên tầng 26 của tòa nhà Bitexco Financial Tower để tham dự buổi meetup "First Cloud AI Journey". Gói gọn chỉ trong ba tiếng đồng hồ (từ 9:00 sáng đến 12:00 trưa), sự kiện mang đến năm phiên chia sẻ liên tiếp về Cloud và AI Agents do các Tech Leads và kỹ sư đang trực tiếp làm việc trong ngành dẫn dắt.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+Là một sinh viên, ban đầu tôi đến đây chỉ để lắng nghe và cảm nhận không khí thực tế của ngành. Không gian buổi chia sẻ khá thoải mái, nhưng ngay khoảnh khắc phần demo trực tiếp hoặc hỏi đáp (Q&A) bắt đầu, cả căn phòng lập tức im phăng phắc khi mọi người đồng loạt cắm cúi ghi chép.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+### Điểm nhấn chính
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+#### Bản Demo Voice AI
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+- **Tổng đài giọng nói tiếng Việt trên AWS**: Được xây dựng với trọng tâm tối ưu độ trễ (latency), vì chỉ một nhịp trễ nhỏ cũng khiến cuộc hội thoại trở nên thiếu tự nhiên
+- **Demo gọi điện phỏng vấn trực tiếp**: AI đã thực hiện một cuộc gọi điện thoại thực tế để phỏng vấn sàng lọc vòng đầu cho vị trí kỹ sư đám mây bằng tiếng Việt, chứng minh công nghệ này đã vượt xa những trang slide lý thuyết để bước vào vận hành thực tế
 
-#### Domain-Driven Design (DDD)
+#### Hai phiên chuyên đề về Bảo mật
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+- **Chia sẻ tài nguyên liên tài khoản (Cross-account)**: Quản lý quyền truy cập tài nguyên trong AWS Organization bằng các ranh giới phân quyền nghiêm ngặt để không người dùng nào vượt quá phạm vi cho phép
+- **Đưa bảo mật hạ tầng vào giai đoạn đầu (Shift-left security)**: Quét mã nguồn Hạ tầng dưới dạng mã (IaC) ngay tại bước pull request và triển khai một agent đóng vai người dùng tấn công (adversarial user-persona) để rà soát môi trường thử nghiệm (staging) trước khi đưa lên hệ thống chính thức
+- **Thông điệp cốt lõi về bảo mật**: Phát hiện rủi ro càng sớm trong vòng đời phát triển thì chi phí khắc phục càng thấp
 
-#### Event-Driven Architecture
+#### Đưa AI Agents vào môi trường Production
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- **Amazon Bedrock AgentCore**: Hướng dẫn chi tiết cách vận hành AI Agents ổn định trong môi trường thực tế (production)
+- **Quản lý bộ nhớ của Agent**: Tách biệt bộ nhớ ngắn hạn và dài hạn để agent ghi nhớ đúng ngữ cảnh của người dùng xuyên suốt các lần tương tác
 
-#### Compute Evolution
+#### Kiro Crew và phiên Hỏi đáp (Q&A) cuối giờ
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- **AI Agents chạy liên tục trong quy trình kỹ thuật**: Sử dụng Kiro Crew để hỗ trợ rà soát mã nguồn (code review) và kiểm tra hệ thống
+- **Vận hành thực tế qua phiên Q&A**: Các diễn giả chia sẻ cách xử lý khi tràn cửa sổ ngữ cảnh (context window), theo dõi lượng token tiêu thụ theo từng thành phần, dọn dẹp bộ nhớ cũ để kiểm soát chi phí, và thiết lập các rào chắn (guardrails) để AI không bao giờ vô tình xóa nhầm hạ tầng hay làm rò rỉ dữ liệu nhạy cảm
 
-#### Amazon Q Developer
+### Áp dụng vào công việc
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Thiết lập rào chắn chặt chẽ và nguyên tắc đặc quyền tối thiểu (least privilege)**: Rà soát toàn bộ khóa truy cập (access keys) trong dự án trợ lý lập trình nhỏ của tôi, đảm bảo không để lọt bất kỳ thông tin bí mật (secrets) nào trong kho mã nguồn, và giới hạn quyền của các công cụ ở mức tối thiểu nhất
+- **Quản lý ngữ cảnh và bộ nhớ như tài nguyên đắt đỏ**: Chia nhỏ các tác vụ, mở phiên làm việc mới cho từng tác vụ, và chỉ cung cấp những ngữ cảnh thực sự liên quan thay vì dán cả khối dữ liệu khổng lồ
+- **Đưa bước kiểm tra bảo mật lên đầu quy trình**: Rà soát cấu hình hạ tầng và danh sách phân quyền trước mọi lần triển khai—kể cả với các bản dựng thử nghiệm—thay vì đợi hệ thống chạy xong mới lo sửa lỗi bảo mật
+- **Học hỏi từ những người xây dựng hệ thống thực tế**: Chọn một chủ đề từ buổi meetup—như xây dựng một agent gọn nhẹ có ghi nhật ký (logging) đầy đủ—và ghi chép lại những gì học được trong quá trình làm
+- **Chủ động hơn trong việc kết nối (networking)**: Đặt ít nhất một câu hỏi trong phiên Q&A và chủ động giới thiệu bản thân với hai người bạn mới tại các sự kiện cộng đồng sắp tới
 
-### Những Gì Học Được
+### Trải nghiệm sự kiện
 
-#### Tư Duy Thiết Kế
+#### Tư duy kỹ thuật quan trọng hơn công cụ cụ thể
+Tôi rời khỏi Bitexco với cái đầu hơi quá tải, nhưng theo hướng tích cực nhất. Điều đọng lại trong tôi không phải là một công cụ cụ thể nào, mà là tư duy làm kỹ thuật: làm cho AI chạy được mới chỉ là bước một; giữ cho nó an toàn, tối ưu chi phí và nằm trong tầm kiểm soát mới là công việc thực sự.
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Bài học chính về thực hành và phát triển bản thân
+- **Thiết kế ưu tiên sự an toàn**: Những người làm kỹ thuật nghiêm túc luôn tự hỏi *"Điều gì sẽ xảy ra nếu hệ thống gặp sự cố?"* trước khi hỏi *"Nó có thể làm được gì?"*
+- **Kỷ luật giữ ngữ cảnh tinh gọn**: Ngữ cảnh cồng kềnh vừa gây tốn kém chi phí vừa dễ làm giảm độ chính xác của mô hình.
+- **Phát hiện rủi ro từ sớm**: Phát hiện sai sót về cấu hình và phân quyền trước khi triển khai giúp tránh những hậu quả đắt giá về sau.
+- **Thu hẹp khoảng cách giữa lớp học và thực tế**: Lắng nghe các kỹ sư chia sẻ về những nút thắt thực tế giúp nhận ra những thói quen cần thiết ngoài phạm vi bài tập trên lớp.
 
-#### Kiến Trúc Kỹ Thuật
+#### Bước tiếp theo
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+Tuần này, tôi sẽ bắt đầu bằng hai hành động cụ thể: rà soát lại quyền truy cập và thông tin bảo mật trong dự án hiện tại, đồng thời rèn luyện thói quen quản lý ngữ cảnh tinh gọn hơn mỗi khi làm việc với AI. Với những ai cũng mới bắt đầu hành trình điện toán đám mây, việc tham dự một buổi meetup như thế này mang lại lượng giá trị thực tiễn khổng lồ chỉ trong một buổi sáng.
 
-#### Chiến Lược Hiện Đại Hóa
+#### Một số hình ảnh sự kiện
+![First Cloud AI Journey Meetup tại Bitexco - Ảnh 1](FCJ.jpg)
+![First Cloud AI Journey Meetup tại Bitexco - Ảnh 2](FCJ1.jpg) 
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+> Nhìn chung, ba tiếng đồng hồ sáng thứ Bảy tại Bitexco đã định hình lại cách tôi tiếp cận kỹ thuật AI—chuyển trọng tâm từ việc chỉ làm cho bản demo hoạt động sang xây dựng các hệ thống an toàn, tối ưu chi phí và có thể kiểm soát được trong môi trường thực tế.

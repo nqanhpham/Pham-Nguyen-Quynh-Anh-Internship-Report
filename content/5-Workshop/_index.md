@@ -1,31 +1,74 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-10-28T10:00:00+07:00
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+# AWS Deployment Workshop Report
+## Tomato Leaf Disease Classification with EC2, S3, and CloudWatch
 
-#### Overview
+> **Region:** Asia Pacific (Sydney) `ap-southeast-2`  
+> **Source Repository:** [starkkk1/plant-disease-detection](https://github.com/starkkk1/plant-disease-detection)  
+> **Deployment Status:** Single-instance AWS demonstration deployment<br>
+> **Target Workshop Completion:** November 27, 2026 (before the November 30 deadline)
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+---
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+### Executive Summary
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
+The **Plant Disease Detection** project has progressed from local PyTorch experiments to a working containerized demonstration on Amazon Web Services (AWS). The deployment shows how the model can be served through a web application and monitored on a small cloud setup; it is not a production service or a validated agricultural diagnostic product.
 
-#### Content
+A single **Amazon EC2** instance runs a responsive **Next.js** frontend and a **FastAPI CPU inference service** in separate containers. **Amazon S3** stores the model artifacts, while **Amazon CloudWatch** and **Amazon SNS** provide logs, host metrics, and a RAM threshold email alert. Deployment and rollback are manual. The setup has one host, limited access controls, and no high availability; model results have not been validated for field use.
 
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+![Plant Disease Detection UI Preview](/images/5-Workshop/plant-disease/frontend-mobile.png?width=750px)
+
+---
+
+### Recorded Configuration
+
+| Configuration Item | Recorded Specification |
+|---|---|
+| **AWS Region** | Asia Pacific Sydney / `ap-southeast-2` |
+| **Primary AWS Services** | Amazon EC2, Amazon S3, Amazon CloudWatch |
+| **Supporting Services** | AWS IAM, Amazon VPC, Security Groups, Amazon SNS |
+| **Application Stack** | Next.js Standalone (Node.js 22), FastAPI, PyTorch (CPU), Docker, GHCR |
+| **Deployment Model** | One EC2 host with two containers; manual deployment and rollback |
+| **Machine Learning Architecture** | Knowledge-distilled MobileNetV3-Small (Student) from ConvNeXt-Tiny (Teacher) |
+| **Monitoring Scope** | Custom CloudWatch Agent (CPU, RAM, Disk metrics) + Automated RAM Alarm (>85%) |
+
+---
+
+### Deployment Overview
+
+The diagram summarizes the release path. Detailed architecture is in [5.3](5.3-architecture-design/); manual deployment steps are in [5.4](5.4-deployment-strategy/).
+
+```mermaid
+graph LR
+    Dev["Developer"] -->|push to master| CI["GitHub Actions<br/>test and build"]
+    CI -->|publish images| GHCR["GHCR"]
+    Train["Local model workflow"] -->|upload artifacts| S3["Private S3"]
+    GHCR -->|manual pull| EC2["Single EC2 host<br/>Next.js + FastAPI"]
+    S3 -->|manual download and hash check| EC2
+    User["Browser"] -->|HTTP| EC2
+    EC2 -->|logs and host metrics| CW["CloudWatch"]
+    CW -->|RAM alarm| SNS["SNS email"]
+```
+
+---
+
+### Workshop Sections
+
+1. **[5.1 Introduction](5.1-workshop-overview/)**
+   Introduction to the 11-class tomato leaf classification problem, knowledge distillation benchmarks, and Grad-CAM++ explainability.
+2. **[5.2 Prerequisites & Setup](5.2-prerequiste/)**
+   AWS account configuration, VPC subnets, client-restricted Security Groups, IAM Instance Profiles, and Docker engine setup.
+3. **[5.3 Architecture & Design](5.3-architecture-design/)**
+   System boundaries, component roles, single-host design, and how S3 artifacts connect to the API runtime.
+4. **[5.4 Deployment Strategy](5.4-deployment-strategy/)**
+   CI image publishing, manual model-artifact retrieval and hash verification, container startup, and application checks.
+5. **[5.5 Monitoring & Security](5.5-quality-assurance/)**
+   Container logs, CloudWatch host metrics and RAM alerts, plus the access and container controls used in the demo.
+6. **[5.6 Operations & Cleanup](5.6-operations-cleanup/)**
+   Daily start/stop procedures, public IP updates, removal of demo resources, and a final check for leftover billable resources.

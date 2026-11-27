@@ -1,57 +1,53 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
+date: 2026-11-23
 weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 11 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Learn the basics of containers and Docker.
+* Understand what Amazon Elastic Container Registry (Amazon ECR) and Amazon Elastic Container Service (Amazon ECS) do.
+* Practice building, saving, and launching containerized apps on AWS.
+Understand why containers are helpful when deploying apps in the cloud.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Go over the Serverless Computing topics from last week.<br>- Learn the basics of containers and Docker.<br>- Study how virtual machines and containers differ from each other. | 23/11/2026 | 23/11/2026 | https://000068.awsstudygroup.com/ |
+| 3 | - Set up Docker and practice basic Docker commands.<br>- Build Docker Images using Dockerfiles.<br>- Practice creating and running containers on a local machine. | 24/11/2026 | 24/11/2026 | https://000068.awsstudygroup.com/1-install-docker/ |
+| 4 | - Learn how Amazon Elastic Container Registry (Amazon ECR) works.<br>- Set up a private container repository.<br>- Upload Docker Images from a local machine to Amazon ECR. | 25/11/2026 | 25/11/2026 | https://000068.awsstudygroup.com/2-amazon-ecr/ |
+| 5 | - Learn how Amazon Elastic Container Service (Amazon ECS) works.<br>- Set up an ECS Cluster, Task Definition, and Service.<br>- Launch a containerized app using Amazon ECS. | 26/11/2026 | 26/11/2026 | https://000068.awsstudygroup.com/3-amazon-ecs/ |
+| 6 | - Double-check that the containerized app launched properly.<br>- Watch container status and fix any setup or deployment bugs.<br>- Wrap up the week's notes and finish the Week 11 hands-on lab. | 27/11/2026 | 27/11/2026 | https://000068.awsstudygroup.com/4-clean-up/ |
 
 
 ### Week 11 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Understood how containers work and why they are often better than traditional virtual machines for launching apps.
 
-* Successfully created and configured an AWS Free Tier account.
+* Learned the core parts of Docker, including:
+  * Docker Images
+  * Docker Containers
+  * Dockerfiles
+  * Docker Hub
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Successfully built Docker Images and ran containerized apps on a local machine.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Learned how to set up and manage private container repositories using Amazon Elastic Container Registry (Amazon ECR).
 
-* Used AWS CLI to perform basic operations such as:
+* Successfully uploaded Docker Images to Amazon ECR to store and organize them in the cloud.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+* Understood how Amazon Elastic Container Service (Amazon ECS) is structured and how it runs apps, including:
+  * ECS Cluster
+  * Task Definition
+  * Service
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Successfully launched a containerized app on Amazon ECS and checked that the service ran smoothly.
+
+* Gained practical experience tracking container launches and fixing common setup bugs.
+
+* Finished all hands-on labs for Docker, Amazon ECR, and Amazon ECS in the Cloud Journey learning path.
+
+* Built a solid base for running scalable containerized apps and getting ready for modern cloud-native app development.

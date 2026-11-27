@@ -1,57 +1,47 @@
 ---
 title: "Week 6 Worklog"
-date: 2024-01-01
+date: 2026-10-19
 weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 6 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Study the basics of Elastic Load Balancing (ELB) on AWS.
+* Understand how Amazon EC2 Auto Scaling helps boost app availability and scalability.
+* Practice launching an Application Load Balancer and an Auto Scaling Group.
+* Learn how to build a reliable and flexible app layout on AWS.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start day | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Review the Amazon RDS concepts learned in the previous week.<br>- Learn the basics of Elastic Load Balancing (ELB) and the different types of load balancers available on AWS. | 19/10 | 19/10 | https://000058.awsstudygroup.com/en/1-introduce/ |
+| 3 | - Study how the Application Load Balancer (ALB) works.<br>- Practice creating a Target Group and configuring Health Checks for EC2 instances. | 20/10 | 20/10 | https://000058.awsstudygroup.com/en/2-prerequiste/ |
+| 4 | - Learn the fundamentals of Amazon EC2 Auto Scaling and Launch Templates.<br>- Configure an Auto Scaling Group (ASG) with minimum, desired, and maximum capacity settings. | 21/10 | 21/10 | https://000058.awsstudygroup.com/en/ |
+| 5 | - Integrate the Auto Scaling Group with the Application Load Balancer and Target Group.<br>- Test scaling behavior, health check replacement, and traffic distribution across instances. | 22/10 | 22/10 | https://000058.awsstudygroup.com/en/ |
+| 6 | - Review the ELB and Auto Scaling architecture built during the week.<br>- Clean up lab resources and summarize key takeaways. | 23/10 | 23/10 | https://000058.awsstudygroup.com/en/ |
 
 
 ### Week 6 Achievements:
+* Grasped the core purpose of Amazon Relational Database Service (Amazon RDS), why fully managed database services on AWS are beneficial for running scalable relational databases, and how automated operations and security settings work together to keep data safe.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Explored the fundamental concepts, functions, and purposes of the main Amazon RDS components:
+  * Database Instances and Database Engines: Acting as underlying servers and software systems for hosting structured data in the cloud, covering supported engines such as:
+    * MySQL
+    * PostgreSQL
+    * MariaDB
+    * Microsoft SQL Server
+    * Oracle Database
+  * Multi-AZ Deployment: Designed to ensure high availability and automatic failover during unexpected outages.
+  * Automated Backups and Snapshots: Used for safeguarding system information and enabling smooth system and data recovery over time.
 
-* Successfully created and configured an AWS Free Tier account.
+* Provisioned and started an Amazon RDS instance while configuring the required network parameters, security groups, and access settings.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Linked up to the RDS database via a client tool to verify smooth connectivity, performance, and service operation.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Arranged automated backups, generated database snapshots for system recovery, and tracked database performance and health metrics through Amazon CloudWatch.
 
-* Used AWS CLI to perform basic operations such as:
+* Finished RDS practical labs, secured hands-on skill in deploying and handling relational databases on AWS, and created a strong groundwork for connecting databases to cloud apps and getting ready for higher-level AWS architecture in upcoming weeks.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* By the end of the sixth week, I had become comfortable core load balancing and auto scaling concepts using the AWS Management Console, establishing a solid foundation for upcoming AWS architecture topics.

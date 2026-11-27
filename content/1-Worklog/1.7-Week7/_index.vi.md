@@ -1,59 +1,50 @@
 ---
 title: "Worklog Tuần 7"
-date: 2024-01-01
+date: 2026-10-26
 weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững kiến thức nền tảng về AWS CloudFormation.
+* Hiểu các dịch vụ AWS cơ bản, cách sử dụng Console và CLI.
+* Thực hành thiết lập tài nguyên AWS bằng các template CloudFormation.
+* Học cách tự động hóa việc triển khai và quản lý hạ tầng trên AWS.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Ôn tập lại các chủ đề Elastic Load Balancing và Auto Scaling từ tuần trước.<br>- Tìm hiểu kiến thức cơ bản về AWS CloudFormation và các ý tưởng chính đằng sau Infrastructure as Code (IaC). | 26/10/2026 | 26/10/2026 | https://000005.awsstudygroup.com/operations/infrastructure-as-code/cloudformation/ |
+| 3 | - Tìm hiểu cách tổ chức một template AWS CloudFormation.<br>- Học cách hoạt động của các phần trong template như Parameters, Resources, Outputs và Mappings.<br>- Làm quen với việc viết cú pháp YAML cho CloudFormation. | 27/10/2026 | 27/10/2026 | https://000005.awsstudygroup.com/operations/infrastructure-as-code/cloudformation/ |
+| 4 | - Thực hành viết một template CloudFormation đơn giản.<br>- Sử dụng CloudFormation để thiết lập các tài nguyên AWS như Amazon S3 Bucket hoặc Amazon EC2 Instance.<br>- Theo dõi tiến trình thiết lập thông qua CloudFormation Stacks. | 28/10/2026 | 28/10/2026 | https://000005.awsstudygroup.com/operations/infrastructure-as-code/cloudformation/ |
+| 5 | - Học cách chỉnh sửa và xóa các CloudFormation Stacks.<br>- Kiểm tra cách thức hoạt động của Change Sets và Stack Events.<br>- Thực hành thay đổi cấu hình đám mây bằng cách chỉnh sửa template CloudFormation. | 29/10/2026 | 29/10/2026 | https://000005.awsstudygroup.com/operations/infrastructure-as-code/cloudformation/ |
+| 6 | - Rà soát lại các CloudFormation Stacks đã tạo trong tuần.<br>- Tìm và khắc phục các lỗi xác thực (validation) và thiết lập template.<br>- Tổng hợp ghi chú trong tuần và hoàn thành bài lab thực hành Tuần 7. | 30/10/2026 | 30/10/2026 | https://000005.awsstudygroup.com/operations/infrastructure-as-code/cloudformation/ |
 
 
 ### Kết quả đạt được tuần 7:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Hiểu được các ý tưởng chính của Infrastructure as Code (IaC) và tầm quan trọng của nó trong việc tự động hóa thiết lập hạ tầng AWS.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Nắm được các phần chính của một template AWS CloudFormation, bao gồm:
+  * Parameters
+  * Resources
+  * Outputs
+  * Mappings
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Làm quen tốt với việc viết template CloudFormation bằng định dạng YAML.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Xây dựng và khởi chạy thành công các tài nguyên AWS bằng CloudFormation.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Nắm được cách tạo, chỉnh sửa và xóa các CloudFormation Stacks.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+* Hiểu cách Change Sets và Stack Events hỗ trợ kiểm tra các bản cập nhật hạ tầng trước khi đưa vào vận hành thực tế.
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Tích lũy kinh nghiệm thực tế trong việc tự động hóa thiết lập hệ thống thay vì khởi tạo tài nguyên thủ công trên AWS Management Console.
+
+* Hoàn thành toàn bộ các bài lab thực hành CloudFormation và có cái nhìn rõ nét hơn về cách IaC hoạt động trên AWS.
+
+* Xây dựng nền tảng vững chắc để nghiên cứu về CI/CD pipelines và tự động hóa triển khai ứng dụng trong các tuần tới.
 
 

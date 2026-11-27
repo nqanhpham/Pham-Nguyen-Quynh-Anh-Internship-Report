@@ -1,59 +1,48 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
+date: 2026-11-16
 weight: 2
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 10:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững kiến thức nền tảng về điện toán phi máy chủ (Serverless Computing) trên AWS.
+* Làm quen với việc sử dụng AWS Lambda và Amazon API Gateway.
+* Thực hành viết và khởi chạy các hàm AWS Lambda.
+* Hiểu cách xây dựng các API phi máy chủ mà không cần quản lý máy chủ.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Ôn tập lại các chủ đề Amazon CloudWatch và AWS CloudTrail từ tuần trước.<br>- Tìm hiểu kiến thức cơ bản về Serverless Computing và lý do mô hình này hữu ích.<br>- Nghiên cứu cách AWS Lambda phù hợp với các kiến trúc Serverless. | 16/11/2026 | 16/11/2026 | https://000111.awsstudygroup.com/ |
+| 3 | - Nghiên cứu cấu trúc của AWS Lambda và cách dịch vụ này thực thi mã nguồn.<br>- Viết các hàm Lambda bằng Python hoặc Node.js.<br>- Kiểm thử các hàm Lambda bằng Test Events. | 17/11/2026 | 17/11/2026 | https://000111.awsstudygroup.com/1-lambda-function/ |
+| 4 | - Tìm hiểu cách thức hoạt động của Amazon API Gateway.<br>- Thiết lập một REST API kết nối với AWS Lambda.<br>- Kiểm thử các yêu cầu API bằng trình duyệt web hoặc Postman. | 18/11/2026 | 18/11/2026 | https://000111.awsstudygroup.com/2-api-gateway/ |
+| 5 | - Tìm hiểu cách AWS Lambda kết nối với các dịch vụ như Amazon S3 và Amazon CloudWatch.<br>- Thiết lập các Lambda Triggers.<br>- Theo dõi quá trình thực thi của Lambda thông qua CloudWatch Logs. | 19/11/2026 | 19/11/2026 | https://000111.awsstudygroup.com/3-event-source/ |
+| 6 | - Kiểm tra lại ứng dụng Serverless đã hoàn thiện.<br>- Tìm và khắc phục các lỗi thiết lập hoặc triển khai.<br>- Tổng hợp ghi chú trong tuần và hoàn thành bài lab thực hành Tuần 10. | 20/11/2026 | 20/11/2026 | https://000111.awsstudygroup.com/4-monitoring/ |
 
 
 ### Kết quả đạt được tuần 10:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Hiểu được các ý tưởng chính của Serverless Computing và lợi ích của việc xây dựng ứng dụng mà không cần quản lý máy chủ.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Nắm được các thành phần chính của một kiến trúc serverless trên AWS, bao gồm:
+  * AWS Lambda
+  * Amazon API Gateway
+  * Lambda Triggers
+  * Amazon CloudWatch Logs
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Tạo và khởi chạy thành công các hàm AWS Lambda.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Xây dựng một REST API đơn giản bằng cách kết nối Amazon API Gateway với AWS Lambda.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Hiểu cách API Gateway và các dịch vụ AWS khác tự động kích hoạt các hàm Lambda khi có sự kiện phát sinh.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+* Tích lũy kinh nghiệm thực tế trong việc thiết lập Lambda triggers và theo dõi quá trình chạy của hàm thông qua Amazon CloudWatch Logs.
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Hoàn thành các bài lab thực hành về AWS Lambda và Amazon API Gateway trong lộ trình học tập Cloud Journey.
+
+* Nâng cao kỹ năng thực hành trong việc xây dựng ứng dụng serverless và có cái nhìn rõ nét hơn về cách các công cụ serverless của AWS phối hợp với nhau trong các dự án thực tế.
 
 

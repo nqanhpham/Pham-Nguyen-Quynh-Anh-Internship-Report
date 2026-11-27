@@ -1,59 +1,50 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
+date: 2026-11-02
 weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 8:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu kiến thức cơ bản về Continuous Integration và Continuous Deployment (CI/CD) trên AWS.
+* Làm quen với việc sử dụng AWS CodeCommit, CodeBuild, CodeDeploy và CodePipeline.
+* Thực hành thiết lập pipeline tự động để triển khai ứng dụng.
+* Hiểu cách tự động hóa giúp việc phát triển và triển khai phần mềm nhanh chóng và dễ dàng hơn.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Ôn tập lại các chủ đề CloudFormation từ tuần trước.<br>- Tìm hiểu kiến thức cơ bản về CI/CD và các công cụ phát triển của AWS (AWS Developer Tools). | 02/11/2026 | 02/11/2026 | https://000139.awsstudygroup.com/ |
+| 3 | - Nghiên cứu cách hoạt động của AWS CodeCommit và CodeBuild.<br>- Thiết lập kho mã nguồn (repository) và cấu hình quy trình build. | 03/11/2026 | 03/11/2026 | https://000139.awsstudygroup.com/2-build-sam-pipeline/ |
+| 4 | - Học cách sử dụng AWS CodeDeploy.<br>- Thực hành triển khai ứng dụng lên các Amazon EC2 instance. | 04/11/2026 | 04/11/2026 | https://000139.awsstudygroup.com/3-build-pipeline-for-frontend/ |
+| 5 | - Tìm hiểu cách AWS CodePipeline kết nối toàn bộ quy trình.<br>- Thiết lập một CI/CD pipeline hoàn chỉnh từ đầu. | 05/11/2026 | 05/11/2026 | https://000139.awsstudygroup.com/ |
+| 6 | - Chạy kiểm thử trên pipeline và hoàn tất bài lab thực hành. | 06/11/2026 | 06/11/2026 | https://000139.awsstudygroup.com/4-test-web-operation/ |
 
 
 ### Kết quả đạt được tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Nắm được các ý tưởng chính của Continuous Integration (CI) và Continuous Deployment (CD) trong phát triển phần mềm.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Hiểu chức năng của các công cụ phát triển cốt lõi trên AWS và cách chúng phối hợp với nhau, bao gồm:
+  * AWS CodeCommit
+  * AWS CodeBuild
+  * AWS CodeDeploy
+  * AWS CodePipeline
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Tạo và quản lý thành công kho mã nguồn bằng AWS CodeCommit.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Thiết lập các bước build tự động với AWS CodeBuild và hiểu cách các tệp cấu hình build vận hành.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Triển khai ứng dụng lên Amazon EC2 bằng AWS CodeDeploy và kiểm tra quá trình khởi chạy hoạt động đúng như mong đợi.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+* Xây dựng một CI/CD pipeline hoàn chỉnh bằng cách kết nối CodeCommit, CodeBuild và CodeDeploy thông qua AWS CodePipeline.
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Trải nghiệm thực tế việc cập nhật mã nguồn sẽ tự động kích hoạt các bước build và triển khai, giúp giảm thao tác thủ công và đẩy nhanh tốc độ cập nhật.
+
+* Hoàn thành các bài lab thực hành về AWS Developer Tools và tích lũy kinh nghiệm thực tế trong việc thiết lập quy trình CI/CD trên AWS.
+
+* Tạo khởi đầu thuận lợi để học các kỹ năng DevOps khác và triển khai ứng dụng tự động trong các tuần tiếp theo.
 
 

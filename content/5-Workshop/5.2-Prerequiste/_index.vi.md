@@ -1,242 +1,128 @@
 ---
-title : "Các bước chuẩn bị"
-date : 2024-01-01 
-weight : 2
-chapter : false
-pre : " <b> 5.2. </b> "
+title: "Chuẩn bị & Cài đặt"
+date: 2026-10-28T10:00:00+07:00
+weight: 20
+chapter: false
+pre: "<b>5.2. </b>"
 ---
 
-#### IAM permissions
-Gắn IAM permission policy sau vào tài khoản aws user của bạn để triển khai và dọn dẹp tài nguyên trong workshop này.
+# Chuẩn bị & Cài đặt
+
+Trước khi triển khai ứng dụng Nhận diện Bệnh lá Cây trồng lên Amazon Web Services, cần chuẩn bị đầy đủ tài khoản AWS, quyền hạn IAM, cấu hình mạng VPC và cài đặt các công cụ cần thiết.
+
+---
+
+### Ma trận Điều kiện & Yêu cầu Kỹ thuật
+
+Bảng dưới đây tổng hợp các yêu cầu cấu hình thực tế được ghi nhận trong quá trình triển khai:
+
+| Nhóm Yêu cầu | Cấu hình Tiêu chuẩn | Mục đích & Chi tiết Kỹ thuật |
+|---|---|---|
+| **Tài khoản AWS** | Tài khoản AWS Cá nhân | Đảm bảo môi trường thực hành độc lập, kiểm soát chi phí tối ưu |
+| **Khu vực AWS (Region)** | Sydney (`ap-southeast-2`) | Độ trễ thấp, hỗ trợ đầy đủ các dịch vụ EC2, S3, CloudWatch và SNS |
+| **Máy chủ Ảo (EC2)** | Amazon EC2 (Amazon Linux 2023 x86_64) | Máy chủ chạy Docker Engine, AWS CLI v2 để điều phối container |
+| **Mạng & VPC** | Public Subnet (`0.0.0.0/0` -> Internet Gateway) | Cung cấp đường truyền tải gói phần mềm và phục vụ web; gán Public IPv4 |
+| **Bảo mật Cổng vào** | Cổng `22` (SSH), Cổng `3000` (Frontend), Cổng `8000` (API) | Giới hạn duy nhất tới địa chỉ IP công cộng của người vận hành (`/32`) |
+| **Lưu trữ Trọng số** | Amazon S3 (Bucket Riêng tư - Private) | Lưu tệp checkpoint mô hình dưới tiền tố `mobilenet-distilled-v1/` |
+| **IAM Instance Role** | EC2 Instance Profile | Cấp quyền `s3:GetObject` trên tệp mô hình và `CloudWatchAgentServerPolicy` |
+| **Quyền Truy vấn Log** | `logs:FilterLogEvents` | Cho phép người vận hành truy vấn log container qua AWS CLI |
+| **Tính toàn vẹn Model** | Tệp `model.pth` và `class_to_idx.json` | Kiểm tra tính toàn vẹn bằng mã băm mật mã học SHA256 |
+
+> [!WARNING]
+> Tuyệt đối KHÔNG mở cổng `0.0.0.0/0` cho SSH (cổng 22) hoặc cổng API. Luôn giới hạn IP nguồn vào địa chỉ IP tĩnh của bạn để ngăn chặn nguy cơ xâm nhập trái phép.
+
+---
+
+### Bước 1: Cấu hình AWS CLI & Xác thực Danh tính
+
+Đảm bảo máy trạm vận hành đã cài đặt **AWS CLI v2** và đăng nhập tài khoản có quyền quản trị cần thiết:
+
+![Cấu hình AWS CLI](/images/5-Workshop/5.2-Prerequisite/aws_cli_configure.png?width=700px)
+
+Kiểm tra danh tính đang đăng nhập và đặt khu vực mặc định là Sydney:
+
+```bash
+# Kiểm tra danh tính người dùng AWS
+aws sts get-caller-identity
+
+# Đặt region mặc định là ap-southeast-2 (Sydney)
+export AWS_DEFAULT_REGION="ap-southeast-2"
+aws configure set default.region ap-southeast-2
 ```
+
+---
+
+### Bước 2: Thiết lập Security Group cho EC2
+
+Tạo một Security Group có tên `plant-disease-sg` trong VPC mặc định với các quy tắc Inbound sau:
+
+| Loại | Giao thức | Dải cổng | Nguồn IP | Mục đích |
+|---|---|---|---|---|
+| SSH | TCP | `22` | `<IP_CỦA_BẠN>/32` | Truy cập dòng lệnh quản trị qua SSH |
+| Custom TCP | TCP | `3000` | `<IP_CỦA_BẠN>/32` | Giao diện Web Next.js Frontend |
+| Custom TCP | TCP | `8000` | `<IP_CỦA_BẠN>/32` | Dịch vụ API suy luận FastAPI Backend |
+
+---
+
+### Bước 3: Cấu hình IAM Instance Role & Phân quyền
+
+Gắn một IAM Role vào máy chủ EC2 để các container và tập lệnh nội bộ có thể truy cập Amazon S3 và CloudWatch **mà không cần lưu trữ AWS Access Key hay Secret Key** trên máy ảo.
+
+Gắn các chính sách phân quyền sau vào IAM Role:
+1. **AmazonCloudWatchAgentServerPolicy** (Chính sách do AWS quản lý): Cho phép CloudWatch Agent gửi metrics bộ nhớ, đĩa và tạo log stream.
+2. **PlantDiseaseS3Policy** (Chính sách nội tuyến): Giới hạn quyền đọc nghiêm ngặt chỉ trong thư mục tệp mô hình:
+
+```json
 {
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Sid": "VisualEditor0",
-            "Effect": "Allow",
-            "Action": [
-                "cloudformation:*",
-                "cloudwatch:*",
-                "ec2:AcceptTransitGatewayPeeringAttachment",
-                "ec2:AcceptTransitGatewayVpcAttachment",
-                "ec2:AllocateAddress",
-                "ec2:AssociateAddress",
-                "ec2:AssociateIamInstanceProfile",
-                "ec2:AssociateRouteTable",
-                "ec2:AssociateSubnetCidrBlock",
-                "ec2:AssociateTransitGatewayRouteTable",
-                "ec2:AssociateVpcCidrBlock",
-                "ec2:AttachInternetGateway",
-                "ec2:AttachNetworkInterface",
-                "ec2:AttachVolume",
-                "ec2:AttachVpnGateway",
-                "ec2:AuthorizeSecurityGroupEgress",
-                "ec2:AuthorizeSecurityGroupIngress",
-                "ec2:CreateClientVpnEndpoint",
-                "ec2:CreateClientVpnRoute",
-                "ec2:CreateCustomerGateway",
-                "ec2:CreateDhcpOptions",
-                "ec2:CreateFlowLogs",
-                "ec2:CreateInternetGateway",
-                "ec2:CreateLaunchTemplate",
-                "ec2:CreateNetworkAcl",
-                "ec2:CreateNetworkInterface",
-                "ec2:CreateNetworkInterfacePermission",
-                "ec2:CreateRoute",
-                "ec2:CreateRouteTable",
-                "ec2:CreateSecurityGroup",
-                "ec2:CreateSubnet",
-                "ec2:CreateSubnetCidrReservation",
-                "ec2:CreateTags",
-                "ec2:CreateTransitGateway",
-                "ec2:CreateTransitGatewayPeeringAttachment",
-                "ec2:CreateTransitGatewayPrefixListReference",
-                "ec2:CreateTransitGatewayRoute",
-                "ec2:CreateTransitGatewayRouteTable",
-                "ec2:CreateTransitGatewayVpcAttachment",
-                "ec2:CreateVpc",
-                "ec2:CreateVpcEndpoint",
-                "ec2:CreateVpcEndpointConnectionNotification",
-                "ec2:CreateVpcEndpointServiceConfiguration",
-                "ec2:CreateVpnConnection",
-                "ec2:CreateVpnConnectionRoute",
-                "ec2:CreateVpnGateway",
-                "ec2:DeleteCustomerGateway",
-                "ec2:DeleteFlowLogs",
-                "ec2:DeleteInternetGateway",
-                "ec2:DeleteNetworkInterface",
-                "ec2:DeleteNetworkInterfacePermission",
-                "ec2:DeleteRoute",
-                "ec2:DeleteRouteTable",
-                "ec2:DeleteSecurityGroup",
-                "ec2:DeleteSubnet",
-                "ec2:DeleteSubnetCidrReservation",
-                "ec2:DeleteTags",
-                "ec2:DeleteTransitGateway",
-                "ec2:DeleteTransitGatewayPeeringAttachment",
-                "ec2:DeleteTransitGatewayPrefixListReference",
-                "ec2:DeleteTransitGatewayRoute",
-                "ec2:DeleteTransitGatewayRouteTable",
-                "ec2:DeleteTransitGatewayVpcAttachment",
-                "ec2:DeleteVpc",
-                "ec2:DeleteVpcEndpoints",
-                "ec2:DeleteVpcEndpointServiceConfigurations",
-                "ec2:DeleteVpnConnection",
-                "ec2:DeleteVpnConnectionRoute",
-                "ec2:Describe*",
-                "ec2:DetachInternetGateway",
-                "ec2:DisassociateAddress",
-                "ec2:DisassociateRouteTable",
-                "ec2:GetLaunchTemplateData",
-                "ec2:GetTransitGatewayAttachmentPropagations",
-                "ec2:ModifyInstanceAttribute",
-                "ec2:ModifySecurityGroupRules",
-                "ec2:ModifyTransitGatewayVpcAttachment",
-                "ec2:ModifyVpcAttribute",
-                "ec2:ModifyVpcEndpoint",
-                "ec2:ReleaseAddress",
-                "ec2:ReplaceRoute",
-                "ec2:RevokeSecurityGroupEgress",
-                "ec2:RevokeSecurityGroupIngress",
-                "ec2:RunInstances",
-                "ec2:StartInstances",
-                "ec2:StopInstances",
-                "ec2:UpdateSecurityGroupRuleDescriptionsEgress",
-                "ec2:UpdateSecurityGroupRuleDescriptionsIngress",
-                "iam:AddRoleToInstanceProfile",
-                "iam:AttachRolePolicy",
-                "iam:CreateInstanceProfile",
-                "iam:CreatePolicy",
-                "iam:CreateRole",
-                "iam:DeleteInstanceProfile",
-                "iam:DeletePolicy",
-                "iam:DeleteRole",
-                "iam:DeleteRolePolicy",
-                "iam:DetachRolePolicy",
-                "iam:GetInstanceProfile",
-                "iam:GetPolicy",
-                "iam:GetRole",
-                "iam:GetRolePolicy",
-                "iam:ListPolicyVersions",
-                "iam:ListRoles",
-                "iam:PassRole",
-                "iam:PutRolePolicy",
-                "iam:RemoveRoleFromInstanceProfile",
-                "lambda:CreateFunction",
-                "lambda:DeleteFunction",
-                "lambda:DeleteLayerVersion",
-                "lambda:GetFunction",
-                "lambda:GetLayerVersion",
-                "lambda:InvokeFunction",
-                "lambda:PublishLayerVersion",
-                "logs:CreateLogGroup",
-                "logs:DeleteLogGroup",
-                "logs:DescribeLogGroups",
-                "logs:PutRetentionPolicy",
-                "route53:ChangeTagsForResource",
-                "route53:CreateHealthCheck",
-                "route53:CreateHostedZone",
-                "route53:CreateTrafficPolicy",
-                "route53:DeleteHostedZone",
-                "route53:DisassociateVPCFromHostedZone",
-                "route53:GetHostedZone",
-                "route53:ListHostedZones",
-                "route53domains:ListDomains",
-                "route53domains:ListOperations",
-                "route53domains:ListTagsForDomain",
-                "route53resolver:AssociateResolverEndpointIpAddress",
-                "route53resolver:AssociateResolverRule",
-                "route53resolver:CreateResolverEndpoint",
-                "route53resolver:CreateResolverRule",
-                "route53resolver:DeleteResolverEndpoint",
-                "route53resolver:DeleteResolverRule",
-                "route53resolver:DisassociateResolverEndpointIpAddress",
-                "route53resolver:DisassociateResolverRule",
-                "route53resolver:GetResolverEndpoint",
-                "route53resolver:GetResolverRule",
-                "route53resolver:ListResolverEndpointIpAddresses",
-                "route53resolver:ListResolverEndpoints",
-                "route53resolver:ListResolverRuleAssociations",
-                "route53resolver:ListResolverRules",
-                "route53resolver:ListTagsForResource",
-                "route53resolver:UpdateResolverEndpoint",
-                "route53resolver:UpdateResolverRule",
-                "s3:AbortMultipartUpload",
-                "s3:CreateBucket",
-                "s3:DeleteBucket",
-                "s3:DeleteObject",
-                "s3:GetAccountPublicAccessBlock",
-                "s3:GetBucketAcl",
-                "s3:GetBucketOwnershipControls",
-                "s3:GetBucketPolicy",
-                "s3:GetBucketPolicyStatus",
-                "s3:GetBucketPublicAccessBlock",
-                "s3:GetObject",
-                "s3:GetObjectVersion",
-                "s3:GetBucketVersioning",
-                "s3:ListAccessPoints",
-                "s3:ListAccessPointsForObjectLambda",
-                "s3:ListAllMyBuckets",
-                "s3:ListBucket",
-                "s3:ListBucketMultipartUploads",
-                "s3:ListBucketVersions",
-                "s3:ListJobs",
-                "s3:ListMultipartUploadParts",
-                "s3:ListMultiRegionAccessPoints",
-                "s3:ListStorageLensConfigurations",
-                "s3:PutAccountPublicAccessBlock",
-                "s3:PutBucketAcl",
-                "s3:PutBucketPolicy",
-                "s3:PutBucketPublicAccessBlock",
-                "s3:PutObject",
-                "secretsmanager:CreateSecret",
-                "secretsmanager:DeleteSecret",
-                "secretsmanager:DescribeSecret",
-                "secretsmanager:GetSecretValue",
-                "secretsmanager:ListSecrets",
-                "secretsmanager:ListSecretVersionIds",
-                "secretsmanager:PutResourcePolicy",
-                "secretsmanager:TagResource",
-                "secretsmanager:UpdateSecret",
-                "sns:ListTopics",
-                "ssm:DescribeInstanceProperties",
-                "ssm:DescribeSessions",
-                "ssm:GetConnectionStatus",
-                "ssm:GetParameters",
-                "ssm:ListAssociations",
-                "ssm:ResumeSession",
-                "ssm:StartSession",
-                "ssm:TerminateSession"
-            ],
-            "Resource": "*"
-        }
-    ]
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowS3ModelArtifactsDownload",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::plant-disease-model-artifacts-ap-southeast-2",
+        "arn:aws:s3:::plant-disease-model-artifacts-ap-southeast-2/mobilenet-distilled-v1/*"
+      ]
+    },
+    {
+      "Sid": "AllowOperatorLogInspection",
+      "Effect": "Allow",
+      "Action": [
+        "logs:FilterLogEvents",
+        "logs:GetLogEvents",
+        "logs:DescribeLogStreams"
+      ],
+      "Resource": "arn:aws:logs:ap-southeast-2:*:log-group:/plant-disease/*"
+    }
+  ]
 }
-
 ```
 
-#### Khởi tạo tài nguyên bằng CloudFormation
+![Chính sách IAM](/images/5-Workshop/5.4-Deployment-strategy/iam_audit_role_trust_policy.png?width=700px)
 
-Trong lab này, chúng ta sẽ dùng N.Virginia region (us-east-1).
+---
 
-Để chuẩn bị cho môi trường làm workshop, chúng ta deploy CloudFormation template sau (click link): [PrivateLinkWorkshop ](https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://s3.us-east-1.amazonaws.com/reinvent-endpoints-builders-session/Nested.yaml&stackName=PLCloudSetup). Để nguyên các lựa chọn mặc định.
+### Bước 4: Khởi tạo Phần mềm trên Máy chủ EC2
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack1.png)
+Sau khi SSH vào máy ảo Amazon Linux 2023, tiến hành cài đặt Docker Engine và CloudWatch Agent:
 
-+ Lựa chọn 2 mục acknowledgement 
-+ Chọn Create stack
+```bash
+# Cập nhật các gói phần mềm trên Amazon Linux 2023
+sudo dnf update -y
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack2.png)
+# Cài đặt Docker và Git
+sudo dnf install -y docker git
+sudo systemctl enable --now docker
+sudo usermod -aG docker ec2-user
 
-Quá trình triển khai CloudFormation cần khoảng 15 phút để hoàn thành.
+# Cài đặt CloudWatch Agent
+sudo dnf install -y amazon-cloudwatch-agent
 
-![complete](/images/5-Workshop/5.2-Prerequisite/complete.png)
-
-+ 2 VPCs đã được tạo
-
-![vpcs](/images/5-Workshop/5.2-Prerequisite/vpcs.png)
-
-+ 3 EC2s đã được tạo
-
-![EC2](/images/5-Workshop/5.2-Prerequisite/ec2.png)
+# Kiểm tra các phiên bản
+docker --version
+aws --version
+```

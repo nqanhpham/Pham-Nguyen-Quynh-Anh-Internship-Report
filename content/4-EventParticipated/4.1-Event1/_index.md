@@ -1,126 +1,83 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-29
 weight: 1
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “AWS Cloud & AI Day 2026: HCMC Watch Party”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
-
-### Speakers
-
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- Follow the AWS Cloud & AI Day 2026 keynote and sessions via the Ho Chi Minh City Watch Party hosted by the AWS Study Group community
+- Explore emerging themes in Agentic AI, data foundations, and enterprise cloud infrastructure modernization
+- Exchange practical perspectives with builders, developers, and Solution Architects on moving AI Agents from POC to production and optimizing cloud costs
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Event Atmosphere & Community
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Joined the Watch Party at the AWS office in Ho Chi Minh City hosted by the **AWS Study Group** community instead of attending the Hanoi event in person
+- Packed room with **over 300 builders** dedicating a full day to learning and discussion
+- High-energy intermissions where attendees immediately turned to discuss keynote topics and share perspectives
 
-#### Transitioning to modern application architecture – Microservices
+#### Three Key Takeaways from the Keynote
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **Rise of Agentic AI**: AI moving beyond answering prompts to autonomously executing multi-step workflows
+- **Criticality of a solid data foundation**: Serving as a prerequisite for real-world AI adoption
+- **Enterprise cloud infrastructure modernization**: Strategic approaches to modernizing cloud foundations for production scale
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Real Value at the Roundtable Discussions
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **POC to production realities**: Solution Architects and developers shared candid roadblocks when transitioning an AI Agent from a proof of concept (POC) to production
+- **Practical cloud cost optimization**: Real-world strategies for controlling and optimizing cloud spend
+- **Practitioner insights over slides**: Hearing builders break down actual deployments hit much harder than reading slide decks alone
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Production & Engineering Mindset
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **A working demo is just the starting line**: A wide operational gap separates an AI Agent running locally from one operating reliably in production
+- **Data defines the ceiling of AI**: Scattered data and inconsistent naming limit model effectiveness regardless of model upgrades
+- **Cost is an architectural concern**: Serious engineers estimate and factor in costs when drawing the architecture diagram rather than treating billing as an afterthought
 
-#### Technical Architecture
+#### Community Learning
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Shared experience amplifies retention**: Watching the same keynote alongside a local builder community turns passive viewing into active peer learning
+- **Value of breaking the ice**: Casual break conversations yield practical insights that solo documentation reading cannot replicate
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Harden personal AI Agent project**: Add logging to trace agent actions, tighten access permissions using **least privilege**, and set up monitoring to catch agent errors
+- **Standardize project data first**: Consolidate scattered files and enforce consistent naming conventions this week before upgrading models
+- **Practice cost estimation**: Estimate cloud costs for every project—including learning and side projects—at design time, then compare against actual usage after 30 days
+- **Network intentionally at future events**: Overcome hesitation to start conversations, aiming to meet at least two new people per event and follow up afterward
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending the **“AWS Cloud & AI Day 2026: HCMC Watch Party”** gave me both an up-to-date view of industry direction and a practical shift in how I build and learn. Key experiences included:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning from practitioners and Solution Architects
+- Keynote sessions clarified how **Agentic AI**, **data readiness**, and **cloud modernization** fit together in enterprise adoption.
+- Breakout roundtables offered candid perspectives from engineers and Solution Architects on **production deployment hurdles** and **cost optimization**.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Technical and architectural reflection
+- Audited my personal AI Agent project against three core pillars: **logging**, **data**, and **cost**.
+- Recognized the need to implement **least-privilege permissions**, action tracing, and error monitoring before treating a local prototype as production-ready.
+- Prioritized cleaning up and standardizing my dataset before experimenting with stronger models.
 
 #### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Pushing past my natural hesitation to talk with attendees sitting nearby led to valuable exchanges about real-world cloud workflows.
+- Reinforced that joining a local tech community like **AWS Study Group** accelerates learning far more effectively than studying in isolation.
 
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- Reliability, security, and monitoring are mandatory steps beyond getting an initial demo to work.
+- Clean, standardized data is the foundation of effective AI behavior.
+- Designing with cost awareness from day one prevents unexpected billing surprises.
 
 #### Some event photos
-*Add your event photos here*  
+![AWS Cloud & AI Day 2026: HCMC Watch Party - Photo 1](CD.jpg)
+![AWS Cloud & AI Day 2026: HCMC Watch Party - Photo 2](CD1.jpg)  
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, the HCMC Watch Party kept me aligned with where cloud and AI are heading while reshaping how I approach production readiness, data foundations, architectural cost, and community learning.

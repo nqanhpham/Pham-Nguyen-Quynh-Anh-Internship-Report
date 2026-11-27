@@ -1,57 +1,59 @@
 ---
 title: "Week 12 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 2
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 12 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Review and consolidate all the knowledge gained throughout the internship.
+* Practice launching a complete AWS setup by connecting the services studied during the program.
+* Finish the internship report, notes, and hands-on labs.
+* Review the knowledge and skills gained after 12 weeks of internship.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Go over all the AWS topics studied from Week 1 to Week 11.<br>- Look back at the hands-on labs and personal notes finished during the internship.<br>- Plan out how to wrap up the internship report. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 3 | - Go over the AWS services used during the internship, including EC2, VPC, S3, RDS, IAM, and CloudFormation.<br>- Practice launching a full AWS setup again using everything learned in the program. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 4 | - Double-check that the launched system works properly.<br>- Test how well the different AWS services connect and work together.<br>- Write down any bugs found along with how they were fixed. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| 5 | - Finish the Worklog, internship notes, and hands-on labs.<br>- Put together study notes, screenshots, and lab results.<br>- Get presentation slides ready for the final internship review. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 6 | - Do a final check of the internship report and all supporting notes.<br>- Wrap up the internship takeaways and review the skills gained.<br>- Complete the internship program. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 
 ### Week 12 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Reviewed and consolidated the knowledge gained throughout the 12-week internship program.
 
-* Successfully created and configured an AWS Free Tier account.
+* Built a clearer practical understanding of the AWS services studied during the internship, including:
+  * Amazon EC2
+  * Amazon VPC
+  * Amazon S3
+  * Amazon RDS
+  * AWS Identity and Access Management (IAM)
+  * Elastic Load Balancing (ELB)
+  * Auto Scaling
+  * AWS CloudFormation
+  * AWS CodePipeline
+  * Amazon CloudWatch
+  * AWS CloudTrail
+  * AWS Lambda
+  * Amazon API Gateway
+  * Amazon Elastic Container Registry (Amazon ECR)
+  * Amazon Elastic Container Service (Amazon ECS)
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Successfully launched a basic cloud setup by connecting multiple AWS services, getting a better feel for how they work together in real projects.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Got better at picking and using the right AWS services for different app needs.
 
-* Used AWS CLI to perform basic operations such as:
+* Finished the internship worklog, notes, and all required hands-on labs.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+* Improved practical skills in using the AWS Management Console, AWS CLI, and setting up cloud resources following AWS best practices.
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Sharpened problem-solving skills by spotting and fixing bugs during hands-on labs.
+
+* Built an all-around understanding of how to design, launch, track, and manage cloud setups and apps on AWS.
+
+* Successfully completed the 12-week internship program with a solid base in AWS Cloud Computing, getting ready for future AWS certifications and real-world cloud projects.
