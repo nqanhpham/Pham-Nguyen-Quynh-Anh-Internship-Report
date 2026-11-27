@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.4. </b>"
 ---
 
-# Deployment Strategy
+
 
 ### 5.4.1 CI Build and Image Publishing
 

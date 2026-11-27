@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.4. </b>"
 ---
 
-# Chiến lược Triển khai
+
 
 ### 5.4.1 CI Build và Phát hành Image
 
