@@ -14,7 +14,7 @@ pre: "<b>5.1. </b>"
 
 Ứng dụng nhận ảnh **JPEG** hoặc **PNG** và trả về danh sách lớp dự đoán theo thứ hạng cùng điểm số của mô hình. Điểm số này chưa được hiệu chuẩn thành xác suất; kết quả trên tập dữ liệu ngoài nhỏ chưa chứng minh độ tin cậy với ảnh chụp thực địa.
 
-![Giao diện Ứng dụng Di động](/images/5-Workshop/plant-disease/frontend-mobile.png?width=700px)
+![Giao diện Ứng dụng Di động](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/frontend-mobile.png?width=700px)
 
 ---
 
@@ -69,7 +69,7 @@ graph TD
 
 Ứng dụng có **Grad-CAM++** để trực quan hóa các vùng ảnh liên quan đến dự đoán. Bản đồ nhiệt chỉ hỗ trợ quan sát cách mô hình phản hồi; nó không phân đoạn tổn thương hay xác nhận chẩn đoán.
 
-![Tính năng Grad-CAM++ trên Giao diện Di động](/images/5-Workshop/plant-disease/frontend-explain-mobile.png?width=700px)
+![Tính năng Grad-CAM++ trên Giao diện Di động](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/frontend-explain-mobile.png?width=700px)
 
 #### So sánh Biểu đồ Nhiệt giữa các Kiến trúc
 

@@ -14,7 +14,7 @@ The **Plant Disease Detection** project is a learning and engineering demonstrat
 
 The application accepts **JPEG** or **PNG** images and returns ranked class predictions with model scores. These scores are not calibrated probabilities, and performance on the small external dataset does not establish reliability on field images.
 
-![Plant Disease Detection Mobile UI](/images/5-Workshop/plant-disease/frontend-mobile.png?width=700px)
+![Plant Disease Detection UI Preview](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/frontend-mobile.png?width=750px)
 
 ---
 
@@ -69,7 +69,7 @@ graph TD
 
 The application includes **Grad-CAM++ (Generalized Gradient-weighted Class Activation Mapping)** as a visual aid for inspecting image regions associated with a prediction. A heatmap is an attribution visualization; it does not identify lesions or confirm a diagnosis.
 
-![Grad-CAM++ Mobile UI](/images/5-Workshop/plant-disease/frontend-explain-mobile.png?width=700px)
+![Grad-CAM++ Mobile UI](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/frontend-explain-mobile.png?width=700px)
 
 #### Visual Comparison Across Architectures
 
