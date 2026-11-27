@@ -53,11 +53,9 @@ The architecture places AI agents and human experts where each adds the most val
 
 Personal takeaway: this is a practical direction for security operations—letting AI agents absorb high-volume triage and initial investigation while keeping business-context decisions firmly in human hands.
 
-...Image...
+![Resolving Security Signals Faster with Arctic Wolf's Aurora Agentic SOC](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/3-blogsposted/3.2-blog2/AuroraAgenticSOC.png)
 
 - **Source:** Resolve security signals faster with Arctic Wolf’s Aurora Agentic SOC — Tim Sitze, Dan Jellesma, Kent Whitney, AWS Marketplace Blog (October 16, 2026): https://aws.amazon.com/blogs/awsmarketplace/resolve-security-signals-faster-with-arctic-wolfs-aurora-agentic-soc/
-
-...Guide...
 
 `#AWS` `#FCAJ` `#AWSMarketplace` `#ArcticWolf` `#AgenticSOC` `#AmazonGuardDuty` `#AWSSecurityHub` `#CyberSecurity` `#GenerativeAI` `#AIAgents`
 

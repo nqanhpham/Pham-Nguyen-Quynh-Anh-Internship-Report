@@ -50,10 +50,8 @@ A key advantage of this architecture is routing based on agent confidence rather
 
 Personal takeaway: this is a clean architectural pattern—delegating contextual judgment to the agent while keeping execution order, thresholds, and audit trails firmly under workflow control.
 
-...Image...
+![Automating Medical Coding with Step Functions and Amazon Bedrock AgentCore](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/3-blogsposted/3.1-blog1/AmazonBedrockAgentCore.png)
 
 - **Source:** Automate medical coding with Step Functions and Amazon Bedrock AgentCore — Sachin Doshi, Andrei Maksimov, Rostislav Markov, AWS Architecture Blog (October 21, 2026): https://aws.amazon.com/blogs/architecture/automate-medical-coding-with-step-functions-and-amazon-bedrock-agentcore/
-
-...Guide...
 
 `#AWS` `#FCAJ` `#AmazonBedrock` `#AgentCore` `#StepFunctions` `#GenerativeAI` `#AIAgents` `#MedicalCoding`
