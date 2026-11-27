@@ -22,7 +22,7 @@ Dự án **Plant Disease Detection** đã chuyển từ thử nghiệm PyTorch c
 
 Một máy **Amazon EC2** chạy hai container riêng biệt: giao diện **Next.js** và API suy luận CPU **FastAPI**. **Amazon S3** lưu các tệp mô hình; **Amazon CloudWatch** lưu log container, thu thập metrics máy chủ và hiển thị dashboard. Việc triển khai và quay lui phiên bản được thực hiện thủ công. Cấu hình chỉ có một máy chủ, khả năng kiểm soát truy cập còn hạn chế và chưa có tính sẵn sàng cao; kết quả mô hình chưa được kiểm định trên dữ liệu thực địa.
 
-![Giao diện Ứng dụng Phân loại Bệnh lá](/images/5-Workshop/plant-disease/frontend-mobile.png?width=750px)
+![Giao diện Ứng dụng Phân loại Bệnh lá](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/frontend-mobile.png?width=750px)
 
 ---
 

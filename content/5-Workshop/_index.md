@@ -22,7 +22,7 @@ The **Plant Disease Detection** project has progressed from local PyTorch experi
 
 A single **Amazon EC2** instance runs a responsive **Next.js** frontend and a **FastAPI CPU inference service** in separate containers. **Amazon S3** stores the model artifacts, while **Amazon CloudWatch** provides container logs, host metrics, and a dashboard. Deployment and rollback are manual. The setup has one host, limited access controls, and no high availability; model results have not been validated for field use.
 
-![Plant Disease Detection UI Preview](/images/5-Workshop/plant-disease/frontend-mobile.png?width=750px)
+![Plant Disease Detection UI Preview](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/frontend-mobile.png?width=750px)
 
 ---
 
