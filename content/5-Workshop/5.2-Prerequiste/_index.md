@@ -37,7 +37,7 @@ The table below summarizes the exact configuration requirements recorded during 
 
 Ensure your operator machine has **AWS CLI v2** installed and configured with credentials that have sufficient administrative permissions:
 
-![AWS CLI Configuration](/images/5-Workshop/5.2-Prerequisite/aws_cli_configure.png?width=700px)
+![AWS CLI Configuration](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.2-prerequisite/aws_cli_configure.png?width=700px)
 
 Run the following command to verify your authenticated caller identity and set the active region to Sydney:
 
@@ -102,7 +102,7 @@ Attach the following IAM policies to the role:
 }
 ```
 
-![IAM Role Trust Policy](/images/5-Workshop/5.4-Deployment-strategy/iam_audit_role_trust_policy.png?width=700px)
+![IAM Role Trust Policy](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.2-prerequisite/iam_audit_role_trust_policy.png?width=700px)
 
 ---
 

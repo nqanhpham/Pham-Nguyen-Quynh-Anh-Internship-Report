@@ -37,7 +37,7 @@ Bảng dưới đây tổng hợp các yêu cầu cấu hình thực tế đư�
 
 Đảm bảo máy trạm vận hành đã cài đặt **AWS CLI v2** và đăng nhập tài khoản có quyền quản trị cần thiết:
 
-![Cấu hình AWS CLI](/images/5-Workshop/5.2-Prerequisite/aws_cli_configure.png?width=700px)
+![Cấu hình AWS CLI](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.2-prerequisite/aws_cli_configure.png?width=700px)
 
 Kiểm tra danh tính đang đăng nhập và đặt khu vực mặc định là Sydney:
 
@@ -102,7 +102,7 @@ Gắn các chính sách phân quyền sau vào IAM Role:
 }
 ```
 
-![Chính sách IAM](/images/5-Workshop/5.4-Deployment-strategy/iam_audit_role_trust_policy.png?width=700px)
+![Chính sách Tin cậy IAM Role](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.2-prerequisite/iam_audit_role_trust_policy.png?width=700px)
 
 ---
 
