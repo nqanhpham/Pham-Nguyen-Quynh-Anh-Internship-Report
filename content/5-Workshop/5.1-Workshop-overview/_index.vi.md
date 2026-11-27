@@ -77,9 +77,9 @@ Bảng sau đây thể hiện cách các kiến trúc mạng khác nhau tập tr
 
 | Kiến trúc | Vai trò | Hình ảnh Trực quan hóa Lớp Phủ (Overlay) |
 |---|---|---|
-| **MobileNetV3-Small Chưng cất** | Mô hình dùng trong demo AWS | ![MobileNetV3 Overlay](/images/5-Workshop/plant-disease/explain-mobilenetv3_small_100_distilled-overlay.png?width=320px) |
-| **ConvNeXt-Tiny** | Mô hình Giáo viên | ![ConvNeXt Overlay](/images/5-Workshop/plant-disease/explain-convnext_tiny-overlay.png?width=320px) |
-| **EfficientNet-B0** | Mô hình Ứng viên | ![EfficientNet Overlay](/images/5-Workshop/plant-disease/explain-efficientnet_b0-overlay.png?width=320px) |
+| **MobileNetV3-Small Chưng cất** | Mô hình dùng trong demo AWS | ![MobileNetV3 Overlay](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/mobilenetv3.png?width=320px) |
+| **ConvNeXt-Tiny** | Mô hình Giáo viên | ![ConvNeXt Overlay](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/convnext.png?width=320px) |
+| **EfficientNet-B0** | Mô hình Ứng viên | ![EfficientNet Overlay](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/efficientnet.png?width=320px) |
 
 ---
 

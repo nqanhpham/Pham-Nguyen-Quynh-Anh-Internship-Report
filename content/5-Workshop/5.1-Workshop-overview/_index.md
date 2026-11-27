@@ -77,9 +77,9 @@ The following visualizations illustrate how different model architectures focus 
 
 | Architecture | Model Role | Heatmap & Overlay Visualization |
 |---|---|---|
-| **MobileNetV3-Small Distilled** | AWS demo model | ![MobileNetV3 Overlay](/images/5-Workshop/plant-disease/explain-mobilenetv3_small_100_distilled-overlay.png?width=320px) |
-| **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](/images/5-Workshop/plant-disease/explain-convnext_tiny-overlay.png?width=320px) |
-| **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](/images/5-Workshop/plant-disease/explain-efficientnet_b0-overlay.png?width=320px) |
+| **MobileNetV3-Small Distilled** | AWS demo model | ![MobileNetV3 Overlay](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/mobilenetv3.png?width=320px) |
+| **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/convnext.png?width=320px) |
+| **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/efficientnet.png?width=320px) |
 
 ---
 
