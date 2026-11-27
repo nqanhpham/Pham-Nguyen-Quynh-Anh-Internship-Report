@@ -148,8 +148,8 @@ Các kết quả đo đạc thực tế trên máy ảo Sydney được ghi nh�
 | **Lớp Dự đoán Cao nhất** | Ảnh lá mẫu | **`Tomato___Bacterial_spot`** với độ tin cậy **0.7058** | **ĐẠT** |
 | **Giao diện Đa nền tảng** | Máy tính & Điện thoại | Truy cập giao diện web mượt mà, phản hồi đầy đủ | **ĐẠT** |
 
-![Kết quả Kiểm tra API Suy luận Trực tiếp](/images/5-Workshop/plant-disease/inference-live-fixed.png?width=750px)
+![Kết quả Kiểm tra API Suy luận Trực tiếp](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.4-deployment-strategy/inference-live-fixed.png?width=750px)
 
 Tệp ảnh mẫu được sử dụng để kiểm thử chẩn đoán bệnh (`tomato-leaf.jpg`):
 
-![Mẫu Ảnh Lá Cà chua Kiểm thử](/images/5-Workshop/plant-disease/tomato-leaf.jpg?width=300px)
+![Mẫu Ảnh Lá Cà chua Kiểm thử](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.4-deployment-strategy/tomato-leaf.jpg?width=300px)

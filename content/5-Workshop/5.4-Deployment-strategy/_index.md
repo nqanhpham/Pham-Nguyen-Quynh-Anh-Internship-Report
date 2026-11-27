@@ -148,8 +148,8 @@ The table below documents the empirical test results recorded on the Sydney EC2 
 | **Top Predicted Class** | Sample fixture | **`Tomato___Bacterial_spot`** with confidence **0.7058** | **PASSED** |
 | **Cross-Device UI** | Desktop & Mobile | Full responsive rendering and interactive UI confirmed | **PASSED** |
 
-![Live Inference API Verification](/images/5-Workshop/plant-disease/inference-live-fixed.png?width=750px)
+![Live Inference API Verification](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.4-deployment-strategy/inference-live-fixed.png?width=750px)
 
 The test fixture image utilized for validation (`tomato-leaf.jpg`):
 
-![Tomato Leaf Test Fixture](/images/5-Workshop/plant-disease/tomato-leaf.jpg?width=300px)
+![Tomato Leaf Test Fixture](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.4-deployment-strategy/tomato-leaf.jpg?width=300px)
