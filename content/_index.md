@@ -28,7 +28,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
-![Your profile picture](images/avatar.png)
+![Your profile picture](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/images/avatar.png)
 
 ### Report Content
 
