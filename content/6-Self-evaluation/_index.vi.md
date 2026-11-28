@@ -7,8 +7,8 @@ pre: " <b> 6. </b> "
 ---
 
 
-Trong suốt thời gian thực tập tại **First Cloud AI Journey (FCAJ)** từ **ngày 14 tháng 09 năm 2026** đến **ngày 14 tháng 12 năm 2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
-Tôi đã tham gia **thực hành các bài lab AWS hằng tuần, viết blog kỹ thuật, tham dự các sự kiện cộng đồng và xây dựng workshop kiến trúc đám mây**, qua đó cải thiện kỹ năng **triển khai hạ tầng AWS (EC2, VPC, IAM, S3, RDS, ELB, Auto Scaling, CloudFormation, CI/CD, CloudWatch, Lambda, API Gateway, ECS), viết tài liệu kỹ thuật, phân tích hệ thống và giao tiếp chuyên môn**.  
+Trong suốt thời gian thực tập tại First Cloud AI Journey (FCAJ) từ ngày 14 tháng 09 năm 2026 đến ngày 14 tháng 12 năm 2026, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
+Tôi đã tham gia thực hành các bài lab AWS hằng tuần, viết blog kỹ thuật, tham dự các sự kiện cộng đồng và xây dựng workshop kiến trúc đám mây, qua đó cải thiện kỹ năng triển khai hạ tầng AWS (EC2, VPC, IAM, S3, RDS, ELB, Auto Scaling, CloudFormation, CI/CD, CloudWatch, Lambda, API Gateway, ECS), viết tài liệu kỹ thuật, phân tích hệ thống và giao tiếp chuyên môn.  
 
 Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy, và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
 

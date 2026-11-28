@@ -6,8 +6,8 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **First Cloud AI Journey (FCAJ)** from ***September 14, 2026** to **December 14, 2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **weekly AWS hands-on labs, technical blog writing, community events, and building a cloud architecture workshop**, through which I improved my skills in **AWS cloud infrastructure (EC2, VPC, IAM, S3, RDS, ELB, Auto Scaling, CloudFormation, CI/CD, CloudWatch, Lambda, API Gateway, ECS), technical documentation, system analysis, and professional communication**.  
+During my internship at First Cloud AI Journey (FCAJ) from September 14, 2026 to December 14, 2026, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
+I participated in weekly AWS hands-on labs, technical blog writing, community events, and building a cloud architecture workshop, through which I improved my skills in AWS cloud infrastructure (EC2, VPC, IAM, S3, RDS, ELB, Auto Scaling, CloudFormation, CI/CD, CloudWatch, Lambda, API Gateway, ECS), technical documentation, system analysis, and professional communication.  
 
 In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
 
