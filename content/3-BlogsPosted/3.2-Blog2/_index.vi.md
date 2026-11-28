@@ -52,11 +52,9 @@ Bài viết đặt AI agent và con người vào đúng vai trò: agent lo phâ
 
 Góc nhìn cá nhân: đây là một hướng đi thực tế cho vận hành bảo mật — AI agent gánh phần phân loại và điều tra khối lượng lớn, còn quyết định cần hiểu bối cảnh doanh nghiệp vẫn thuộc về con người.
 
-...Hình ảnh...
+![Kiến trúc Aurora Agentic SOC của Arctic Wolf trên AWS](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/3-blogsposted/3.2-blog2/AuroraAgenticSOC.png)
 
 - **Nguồn:** Resolve security signals faster with Arctic Wolf’s Aurora Agentic SOC — Tim Sitze, Dan Jellesma, Kent Whitney, AWS Marketplace Blog (16/10/2026): https://aws.amazon.com/blogs/awsmarketplace/resolve-security-signals-faster-with-arctic-wolfs-aurora-agentic-soc/
-
-...Hướng dẫn...
 
 `#AWS` `#FCAJ` `#AWSMarketplace` `#ArcticWolf` `#AgenticSOC` `#AmazonGuardDuty` `#AWSSecurityHub` `#CyberSecurity` `#GenerativeAI` `#AIAgents`
 
