@@ -39,11 +39,9 @@ Bài viết ghép bốn tính năng trên vào một kiến trúc tham chiếu:
 
 Góc nhìn cá nhân: chất lượng trải nghiệm của NPC và agent trong game phụ thuộc rất lớn vào việc trạng thái được lưu trữ bền vững và nhất quán, chứ không chỉ nằm ở bản thân mô hình AI.
 
-...Hình ảnh...
+![Kiến trúc Backend Game AI với Amazon DynamoDB](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/3-blogsposted/3.3-blog3/AmazonDynamoDB.png)
 
 - **Nguồn:** Level up your AI-powered game backend with Amazon DynamoDB new features — Naveen Kantamneni, Jackie Jiang, AWS for Games Blog (21/10/2026): https://aws.amazon.com/blogs/gametech/level-up-your-ai-powered-game-backend-with-amazon-dynamodb-new-features/
-
-...Hướng dẫn...
 
 `#AWS` `#FCAJ` `#AmazonDynamoDB` `#AWSforGames` `#GameDev` `#GenerativeAI` `#AIAgents` `#LangGraph` `#SageMakerLakehouse` `#ZeroETL`
 
