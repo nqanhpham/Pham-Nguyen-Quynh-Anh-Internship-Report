@@ -3,7 +3,7 @@ title: "Event 2"
 date: 2026-10-24
 weight: 1
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.2. </b> "
 ---
 
 # Summary Report: “First Cloud AI Journey Meetup at Bitexco”

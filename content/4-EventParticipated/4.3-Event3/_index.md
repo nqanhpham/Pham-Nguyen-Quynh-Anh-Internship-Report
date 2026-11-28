@@ -3,7 +3,7 @@ title: "Event 3"
 date: 2026-10-02
 weight: 1
 chapter: false
-pre: " <b> 4.2. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
 # Summary Report: “Navigating the Future of Cloud & AI in Vietnam – Listening to Dr. Werner Vogels”

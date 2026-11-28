@@ -3,7 +3,7 @@ title: "Event 1"
 date: 2026-09-29
 weight: 1
 chapter: false
-pre: " <b> 4.2. </b> "
+pre: " <b> 4.1. </b> "
 ---
 
 # Summary Report: “AWS Cloud & AI Day 2026: HCMC Watch Party”
