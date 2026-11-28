@@ -49,10 +49,8 @@ Một ưu điểm chính của kiến trúc này là định tuyến dựa trên
 
 Góc nhìn cá nhân: đây là một mẫu kiến trúc gọn gàng — giao phần phán đoán theo ngữ cảnh cho agent trong khi vẫn giữ chặt thứ tự thực thi, các ngưỡng quyết định và dấu vết kiểm toán dưới sự kiểm soát của workflow.
 
-...Image...
+![Kiến trúc Mã hóa Y tế tự động với AWS Step Functions và Amazon Bedrock AgentCore](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/3-blogsposted/3.1-blog1/AmazonBedrockAgentCore.png)
 
 - **Nguồn:** Automate medical coding with Step Functions and Amazon Bedrock AgentCore — Sachin Doshi, Andrei Maksimov, Rostislav Markov, AWS Architecture Blog (21/10/2026): https://aws.amazon.com/blogs/architecture/automate-medical-coding-with-step-functions-and-amazon-bedrock-agentcore/
-
-...Guide...
 
 `#AWS` `#FCAJ` `#AmazonBedrock` `#AgentCore` `#StepFunctions` `#GenerativeAI` `#AIAgents` `#MedicalCoding`
