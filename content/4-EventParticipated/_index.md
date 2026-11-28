@@ -22,7 +22,7 @@ During my internship, I participated in three technical events and community mee
 ### [Event 2: First Cloud AI Journey Meetup](4.2-Event2/)  
 &emsp;**Event Name:** First Cloud AI Journey Meetup  
 
-&emsp;**Date & Time:** 9:00 AM – 12:00 PM,, October 24, 2026  
+&emsp;**Date & Time:** 9:00 AM – 12:00 PM, October 24, 2026  
 
 &emsp;**Location:** AWS Vietnam Office, 26th Floor, Bitexco Financial Tower, No. 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
 
