@@ -17,9 +17,9 @@ Ngày 16 tháng 10 năm 2026  |  Sydney  |  ap-southeast-2
 
 ### 1 Tóm tắt điều hành
 
-Dự án bàn giao bản demo AWS có thể tái tạo, gồm frontend responsive, API suy luận CPU, artifacts model lưu private và một alarm RAM vận hành. GitHub Actions phát hành image; quy trình thủ công có kiểm soát triển khai và rollback các phiên bản image và model tương thích. Phạm vi phù hợp học backend và MLOps, không cần gán nhãn serverless hoặc microservices.
+Dự án bàn giao bản demo AWS có thể tái tạo, gồm frontend responsive, API suy luận CPU, artifacts model lưu private và khả năng quan sát cơ bản qua CloudWatch. GitHub Actions phát hành image; quy trình thủ công có kiểm soát triển khai và rollback các phiên bản image và model tương thích. Phạm vi phù hợp học backend và MLOps, không cần gán nhãn serverless hoặc microservices.
 
-Kịch bản dự toán dùng 240 giờ EC2 trong mười hai tuần, tổng ngân sách gộp 67,20 USD đã gồm dự phòng 20%. Ảnh tài khoản hiển thị 100 USD khả dụng; không giả định đã nhận thêm 100 USD. Cần kiểm tra dịch vụ được credit bù, hạn credit, giá Region và thuế trước khi chi tiêu. Đây là mức dự phòng lập kế hoạch, không phải báo giá AWS. [6–12]
+Ngân sách dự án theo cấu hình demo AWS tải thấp trong file tổng quan: **50 USD mỗi tháng trước thuế**, tương đương **150 USD cho ba kỳ thanh toán tháng** trong thời gian dự án mười hai tuần. Với 200 USD AWS credit đủ điều kiện, cấu hình này được chi trả trong bốn tháng. Khả năng sử dụng và hạn credit phụ thuộc vào tài khoản AWS. [6–12]
 
 
 ### 2 Phát biểu vấn đề
@@ -38,9 +38,8 @@ Dự án cần định danh release có phiên bản, quyền đọc artifacts t
 | --- | --- | --- |
 | Amazon EC2 | Chạy frontend và API | Một host x86_64 tại Sydney |
 | Amazon S3 | Lưu checkpoint và class map | Artifacts private có phiên bản |
-| Amazon CloudWatch | Log metrics dashboard và alarm RAM | Metrics Agent 60 giây; log 7 ngày |
+| Amazon CloudWatch | Log container, metrics máy chủ và dashboard | Metrics Agent 60 giây; log 7 ngày |
 | IAM and VPC | Danh tính và kiểm soát mạng | Instance role và giới hạn source IP |
-| Amazon SNS | Gửi email cảnh báo | Một email subscription đã xác nhận |
 
 
 #### Thiết kế thành phần
@@ -51,7 +50,7 @@ Browser truy cập Next.js tại port 3000 và FastAPI tại port 8000 trên cù
 GitHub Actions -> GHCR -> manual deployment to EC2
 Private S3 artifacts -> host version directory -> read-only API mount
 Browser -> Next.js frontend and FastAPI API
-Container logs + Agent metrics -> CloudWatch -> RAM alarm -> SNS
+Container logs + Agent metrics -> CloudWatch dashboard
 ```
 
 Kiến trúc demo dùng public subnet với inbound bị giới hạn. S3 VPC endpoint, kết nối on-premises, mô phỏng DNS, load balancing và autoscaling nằm ngoài baseline. Có thể đánh giá phần mở rộng mạng private sau, nhưng không ghi nhận là tính năng đã triển khai.
@@ -65,52 +64,47 @@ Tạo instance profile với GetObject giới hạn đúng prefix và quyền g�
 
 Xác minh readiness, dự đoán ảnh thật, schema response và model identity. Sau đó kiểm tra upload cùng Grad-CAM++ trên desktop và điện thoại. Đo latency API với số request và concurrency được khai báo thay vì xem một request là p95. Chỉ đánh giá macro F1 và recall từng lớp khi có dữ liệu gán nhãn độc lập; không cam kết accuracy chẩn đoán nếu chưa đánh giá.
 
-Dùng CloudWatch Logs cho hai container và Agent metrics cho RAM cùng đĩa. Giữ log bảy ngày, cấu hình một alarm RAM Average lớn hơn 85% trong ba datapoint một phút. Xác nhận SNS bằng kiểm thử ngưỡng có kiểm soát rồi khôi phục 85. Ghi nhận diễn tập rollback và EC2 stop/start, gồm cập nhật public IP và CORS.
+Dùng CloudWatch Logs cho hai container và CloudWatch Agent để thu thập metrics bộ nhớ cùng đĩa, lưu log trong bảy ngày. Theo dõi dashboard máy chủ trong quá trình vận hành. Ghi nhận diễn tập rollback và EC2 stop/start, gồm cập nhật public IP và CORS.
 
 
 ### 5 Tiến độ và các mốc bàn giao
 
-Mỗi tuần phân bổ 20 giờ làm việc, tổng cộng 240 giờ. Đây là kế hoạch đề xuất mười hai tuần, không phải ghi lại ngày công đã thực hiện. Runtime EC2 được dự toán riêng ở tổng 240 giờ; không bắt buộc trùng từng giờ làm việc.
+Mỗi tuần phân bổ 20 giờ làm việc, tổng cộng 240 giờ. Lịch đề xuất chạy từ ngày 7/9 đến 27/11/2026; ngày làm việc cuối là 27/11, trước hạn 30/11. Đây là kế hoạch, không phải ghi lại ngày công đã thực hiện. Chi phí AWS áp dụng cấu hình theo tháng trong bảng ngân sách dưới đây, không tính từ số giờ làm việc dự kiến.
 
-| Tuần | Công việc | Bằng chứng |
+| Tuần và ngày dự kiến | Công việc | Bằng chứng |
 | --- | --- | --- |
-| 1 20 h | Phạm vi và tiêu chí nghiệm thu | Chốt phạm vi kiến trúc |
-| 2 20 h | Audit model preprocessing và nhãn | Manifest artifacts và hash |
-| 3 20 h | Hoàn thiện validation và lỗi API | Hợp đồng API và tests |
-| 4 20 h | Kiểm tra frontend và giải thích | Luồng browser local được xác minh |
-| 5 20 h | Đóng gói container production | Hai image qua smoke tests |
-| 6 20 h | Hoàn thiện CI và phát hành GHCR | Digest release được phát hành |
-| 7 20 h | Chuẩn bị IAM mạng và ngân sách | Role EC2 và kết nối giới hạn |
-| 8 20 h | Lưu và tải artifacts từ S3 | Hash tải về khớp |
-| 9 20 h | Triển khai EC2 và inference thật | Nghiệm thu desktop và điện thoại |
-| 10 20 h | Cấu hình CloudWatch và alarm RAM | Kiểm tra metrics log và email |
-| 11 20 h | Diễn tập rollback và đo latency | Bằng chứng phục hồi và hiệu năng |
-| 12 20 h | Hoàn thiện báo cáo demo và cleanup | Bàn giao và rà soát chi phí |
+| 1 · 7–11/9 | Phạm vi và tiêu chí nghiệm thu | Chốt phạm vi kiến trúc |
+| 2 · 14–18/9 | Audit model preprocessing và nhãn | Manifest artifacts và hash |
+| 3 · 21–25/9 | Hoàn thiện validation và lỗi API | Hợp đồng API và tests |
+| 4 · 28/9–2/10 | Kiểm tra frontend và giải thích | Luồng browser local được xác minh |
+| 5 · 5–9/10 | Đóng gói container demo | Hai image qua smoke tests |
+| 6 · 12–16/10 | Hoàn thiện CI và phát hành GHCR | Digest release được phát hành |
+| 7 · 19–23/10 | Chuẩn bị IAM mạng và ngân sách | Role EC2 và kết nối giới hạn |
+| 8 · 26–30/10 | Lưu và tải artifacts từ S3 | Hash tải về khớp |
+| 9 · 2–6/11 | Triển khai EC2 và inference thật | Nghiệm thu desktop và điện thoại |
+| 10 · 9–13/11 | Cấu hình khả năng quan sát CloudWatch | Kiểm tra log group, metrics máy chủ và dashboard |
+| 11 · 16–20/11 | Diễn tập rollback và đo latency | Bằng chứng phục hồi và hiệu năng |
+| 12 · 23–27/11 | Hoàn thiện báo cáo demo và cleanup | Bàn giao và rà soát chi phí |
 
 
-### 6 Ước tính ngân sách
+### 6 Ngân sách
 
-Dự toán bằng USD trước thuế, credit và ưu đãi tại Sydney. Giả định một c7i-flex.large hoặc loại x86_64 được duyệt sau khi kiểm tra availability và giá. Chưa xác minh loại instance hiện có. Mức EC2 0,12 USD mỗi giờ và gp3 0,12 USD mỗi GiB tháng là giả định dự phòng làm tròn, không khẳng định là giá niêm yết Sydney. Tính lại nếu loại được chọn vượt mức dự toán. IPv4 dùng mức công bố 0,005 USD mỗi giờ. [6–8]
+Ngân sách vận hành cho bản demo tải thấp tại Sydney (`ap-southeast-2`) là **50 USD mỗi tháng trước thuế**. Mức này bao gồm một máy EC2 `t3.medium` chạy 730 giờ mỗi tháng, ổ gp3 20 GiB, một địa chỉ IPv4 public, artifacts model dung lượng nhỏ trên S3 và mức sử dụng thấp cho monitoring. Phân bổ theo tháng:
 
-| Hạng mục | Cơ sở | USD |
-| --- | --- | --- |
-| EC2 | 240 h × $0.12 | $28.80 |
-| Public IPv4 | 240 h × $0.005 | $1.20 |
-| EBS gp3 | 30 GiB × 3 tháng × $0.12 | $10.80 |
-| Metrics dashboard alarm | Dự phòng $3/tháng × 3 | $9.00 |
-| Log và truy vấn | Dự phòng $1/tháng × 3 | $3.00 |
-| Lưu trữ phiên bản và request | dự phòng dự án | $1.00 |
-| SNS email | dự phòng dự án | $0.20 |
-| Truyền dữ liệu | dự phòng tải thấp | $2.00 |
-| Tạm tính |  | $56.00 |
-| Dự phòng | 20% × $56.00 | $11.20 |
-| Tổng cộng |  | $67.20 |
+| Dịch vụ / mức sử dụng | Chi phí tháng |
+|---|---:|
+| EC2 Linux `t3.medium`, 730 giờ | $38.54 |
+| EBS gp3, 20 GiB | $1.60 |
+| Public IPv4, 730 giờ | $3.65 |
+| Checkpoint mô hình và class map trên S3 | $0.01 |
+| CloudWatch logs, metrics máy chủ và dashboard | $0.00 |
+| Truyền dữ liệu Internet trong hạn mức dùng chung 100 GB/tháng | $0.00 |
+| Dự phòng vận hành | $6.20 |
+| **Tổng mỗi tháng** | **$50.00** |
 
-Mười hai tuần tương đương 84 ngày; lưu trữ và monitoring cố định được làm tròn lên ba tháng. Khoản CloudWatch và S3 là hạn mức dự phòng, không phải phép tính chính xác theo đơn giá, và không dựa vào miễn phí Free Tier. Khoản truyền dữ liệu chỉ phù hợp demo nhỏ. Chưa gồm thuế, mua domain, load balancer, NAT Gateway, GPU, training model và VPC endpoint bổ sung. [7–10]
+Dự án mười hai tuần dành ngân sách cho ba kỳ thanh toán tháng, tổng cộng **150 USD trước thuế**. AWS credit đủ điều kiện trị giá 200 USD chi trả được bốn tháng theo ngân sách này, còn 50 USD sau thời gian mười hai tuần. Khả năng đủ điều kiện, số dư và hạn sử dụng credit tùy thuộc tài khoản AWS; cần xác minh tại Billing Console. Hãy đặt cảnh báo ngân sách tháng và thường xuyên kiểm tra mức dùng gộp vì thông báo ngân sách không tự dừng tài nguyên. [6–12]
 
-Với cùng giả định, để EC2 và public IPv4 chạy đủ 2.016 giờ trong mười hai tuần làm tạm tính tăng lên 278,00 USD, tổng có dự phòng là 333,60 USD. Vì vậy, stop máy giữa các buổi là yêu cầu quan trọng của kế hoạch giới hạn credit. EBS và tài nguyên monitoring giữ lại vẫn có chi phí khi instance đã dừng. [2,6–9]
-
-Chỉ dùng số credit 100 USD đã thấy cho đến khi khoản bổ sung thực sự được cấp. Dự toán gộp còn 32,80 USD dư địa trước chênh lệch giá thực và thuế. Đặt cảnh báo ngân sách tháng và rà soát sử dụng gộp hằng tuần với credit được loại khỏi góc nhìn chi phí. Thông báo ngân sách không phải cơ chế chặn chi tiêu tức thời. [11–12]
+Ngân sách này dành cho một máy chủ và lưu lượng demo thấp. Chưa bao gồm thuế, huấn luyện GPU, load balancer, NAT Gateway, database, high availability, lưu lượng vượt hạn mức nêu trên, log hoặc metrics vượt mức, và phụ phí T3 CPU credit. Huấn luyện và nghiên cứu chạy trên máy cục bộ; GHCR và GitHub Actions nằm trong mức sử dụng đã bao gồm của tài khoản. Dừng EC2 giúp giảm phí compute, nhưng dung lượng EBS vẫn tính phí. Kiểm tra AWS Pricing Calculator nếu thay đổi Region hoặc cấu hình. [6–10]
 
 
 ### 7 Đánh giá rủi ro
@@ -123,10 +117,9 @@ Chỉ dùng số credit 100 USD đã thấy cho đến khi khoản bổ sung th�
 | CORS hoặc public IP thay đổi | Cao / Vừa | Tạo lại backend với origin đúng |
 | Lộ quyền hoặc credentials | Vừa / Cao | Dùng instance role S3 private và SSH giới hạn |
 | Host lỗi hoặc quá tải | Vừa / Cao | Đo queue tải và diễn tập phục hồi |
-| Email alarm không đến | Vừa / Vừa | Xác nhận SNS và kiểm thử ngưỡng |
 | Ảnh thực địa khác dữ liệu train | Cao / Cao | Lấy mẫu có nhãn và giới hạn kết luận |
 
-Bản demo ban đầu chấp nhận downtime của một host và truy cập HTTP giới hạn theo IP đã duyệt. Mở production công khai cần đánh giá bảo mật và availability riêng, gồm HTTPS và xác thực. Alarm RAM là alarm vận hành duy nhất trong phạm vi và không bao phủ availability dịch vụ hoặc chất lượng ML.
+Bản demo ban đầu chấp nhận downtime của một host và truy cập HTTP giới hạn theo IP đã duyệt. Mở production công khai cần đánh giá bảo mật và availability riêng, gồm HTTPS và xác thực. Log và metrics CloudWatch hỗ trợ quan sát vận hành nhưng không chứng minh availability dịch vụ hay chất lượng ML.
 
 
 ### 8 Kết quả kỳ vọng
@@ -136,7 +129,7 @@ Bản demo ban đầu chấp nhận downtime của một host và truy cập HTT
 | Release có thể tái tạo | Hai digest image cùng hash checkpoint map và cấu hình |
 | Ứng dụng hoạt động trên AWS | Health predict thành công; xác minh nhận diện và giải thích trên browser |
 | Tải artifacts có kiểm soát | GetObject S3 private bằng instance role và hash khớp |
-| Khả năng quan sát | Log dashboard host một alarm RAM và email SNS nhận được |
+| Khả năng quan sát | Log container, metrics máy chủ và dashboard được rà soát |
 | Phục hồi có tài liệu | Diễn tập rollback và stop/start với thời gian ghi nhận |
 | Hiệu năng được đo | Báo cáo nêu image phần cứng concurrency số mẫu và p95 |
 | Chi phí được kiểm soát | Theo dõi chi phí gộp tuần và bằng chứng cleanup |
@@ -156,7 +149,7 @@ Tài liệu AWS và trang giá được truy cập ngày 16 tháng 10 năm 2026.
 
 [4] Cài đặt CloudWatch Agent
 
-[5] Action của CloudWatch alarm
+[5] Giám sát vận hành bằng CloudWatch
 
 [6] Giá EC2 On Demand
 
