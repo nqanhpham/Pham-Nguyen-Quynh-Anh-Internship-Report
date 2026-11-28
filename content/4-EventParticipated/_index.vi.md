@@ -13,7 +13,7 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 &emsp;**Ngày & Giờ:** Cả ngày (Xem trực tuyến Watch Party & thảo luận), ngày 29 tháng 09 năm 2026  
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+&emsp;**Địa điểm:** Văn phòng AWS tại Thành phố Hồ Chí Minh, tầng 36, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
 
@@ -24,7 +24,7 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 &emsp;**Ngày & Giờ:** 09:00 – 12:00, ngày 24 tháng 10 năm 2026
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+&emsp;**Địa điểm:** Văn phòng AWS tại Thành phố Hồ Chí Minh, tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự 
 
@@ -33,9 +33,9 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 ### [Sự kiện 3: Navigating the Future of Cloud & AI in Vietnam](4.3-Event3/)
 &emsp;**Tên sự kiện:** Navigating the Future of Cloud & AI in Vietnam
 
-&emsp;**Ngày & Giờ:** Ngày 02 tháng 10 năm 2026
+&emsp;**Ngày & Giờ:** 09:00 – 12:00, ngày 02 tháng 10 năm 2026
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+&emsp;**Địa điểm:** Văn phòng AWS tại Thành phố Hồ Chí Minh, tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự 
 
