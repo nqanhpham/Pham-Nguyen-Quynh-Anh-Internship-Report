@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.1. </b>"
 ---
 
-# Giới thiệu
+
 
 ### Giới thiệu Dự án Phân loại Bệnh lá Cây trồng
 

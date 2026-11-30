@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.1. </b>"
 ---
 
-# Introduction
+
 
 ### Introduction to Plant Disease Detection
 

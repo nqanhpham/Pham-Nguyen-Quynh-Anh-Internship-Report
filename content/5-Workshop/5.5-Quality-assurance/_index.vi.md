@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.5. </b>"
 ---
 
-# Giám sát & Bảo mật
+
 
 ### 5.5.1 Thu thập Nhật ký Container & Metrics Hệ thống
 

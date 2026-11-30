@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.5. </b>"
 ---
 
-# Monitoring & Security
+
 
 ### 5.5.1 Container Logging & Host Metrics Collection
 

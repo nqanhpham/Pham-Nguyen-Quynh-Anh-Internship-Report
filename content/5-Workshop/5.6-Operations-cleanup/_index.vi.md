@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.6. </b>"
 ---
 
-# Vận hành & Thu hồi
+
 
 ### Quy trình Vận hành Tiết kiệm Chi phí Hằng ngày
 

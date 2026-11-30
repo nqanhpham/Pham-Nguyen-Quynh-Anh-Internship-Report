@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.3. </b>"
 ---
 
-# Kiến trúc & Thiết kế
+
 
 ### Tổng quan Kiến trúc Toàn diện Hệ thống
 

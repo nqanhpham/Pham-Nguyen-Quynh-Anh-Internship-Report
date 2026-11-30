@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.6. </b>"
 ---
 
-# Operations & Cleanup
+
 
 ### Daily Operational Routine
 
