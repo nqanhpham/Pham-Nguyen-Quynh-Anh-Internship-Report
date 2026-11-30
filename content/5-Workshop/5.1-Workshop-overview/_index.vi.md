@@ -69,7 +69,7 @@ graph TD
 
 Ứng dụng có **Grad-CAM++** để trực quan hóa các vùng ảnh liên quan đến dự đoán. Bản đồ nhiệt chỉ hỗ trợ quan sát cách mô hình phản hồi; nó không phân đoạn tổn thương hay xác nhận chẩn đoán.
 
-![Tính năng Grad-CAM++ trên Giao diện Di động](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/images/5-Workshop/5.1-Workshop-overview/frontend-explain-mobile.png)
+![Tính năng Grad-CAM++ trên Giao diện Di động](https://nqanhpham.github.io/Pham-Nguyen-Quynh-Anh-Internship-Report/5-workshop/5.1-workshop-overview/frontend-explain-mobile.png?width=700px)
 
 #### So sánh Biểu đồ Nhiệt giữa các Kiến trúc
 
