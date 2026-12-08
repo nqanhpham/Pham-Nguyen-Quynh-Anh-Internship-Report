@@ -19,7 +19,7 @@ Người hướng dẫn (mentor) cấp lớp và đội ngũ quản trị FCAJ l
 Chương trình gắn kết chặt chẽ với chuyên ngành kỹ thuật phần mềm và công nghệ thông tin mà tôi đang theo học tại trường, đồng thời thu hẹp khoảng cách giữa lý thuyết trên giảng đường và vận hành đám mây thực tế. Các khái niệm về mạng máy tính, cơ sở dữ liệu, bảo mật và triển khai ứng dụng trở nên rõ ràng hơn rất nhiều khi được thực hành trực tiếp qua các dịch vụ cốt lõi của AWS (EC2, VPC, IAM, S3, RDS, CloudFormation, CI/CD, Lambda, ECS và Bedrock).*
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong suốt hành trình 12 tuần, tôi đã cải thiện đáng kể cả kỹ năng kỹ thuật lẫn tác phong chuyên nghiệp—từ việc triển khai hạ tầng qua AWS Management Console và AWS CLI đến việc viết tài liệu kiến trúc kỹ thuật bằng Hugo và GitHub Pages. Bên cạnh các bài lab chuyên môn, việc tham gia các sự kiện cộng đồng và buổi meetup đã giúp tôi hình thành những thói quen kỹ thuật thực tế như phân quyền tối thiểu (least-privilege security), ước tính chi phí và viết tài liệu kỹ thuật có cấu trúc.
+Trong suốt hành trình 13 tuần, tôi đã cải thiện đáng kể cả kỹ năng kỹ thuật lẫn tác phong chuyên nghiệp—từ việc triển khai hạ tầng qua AWS Management Console và AWS CLI đến việc viết tài liệu kiến trúc kỹ thuật bằng Hugo và GitHub Pages. Bên cạnh các bài lab chuyên môn, việc tham gia các sự kiện cộng đồng và buổi meetup đã giúp tôi hình thành những thói quen kỹ thuật thực tế như phân quyền tối thiểu (least-privilege security), ước tính chi phí và viết tài liệu kỹ thuật có cấu trúc.
 
 **5. Văn hóa & tinh thần đồng đội**  
 Cộng đồng AWS Study Group và FCAJ rất tích cực. Mọi người—từ các Tech Leads, Solution Architects đến các bạn sinh viên—đều rất gần gũi, tôn trọng lẫn nhau và hào phóng chia sẻ kinh nghiệm thực tiễn. Việc được là một phần của cộng đồng kỹ thuật năng động giúp tôi cảm thấy thực sự kết nối với ngành ngay từ khi còn là sinh viên thực tập.
@@ -30,7 +30,7 @@ Chương trình mang đến lộ trình học tập linh hoạt theo từng tu�
 
 ### Một số câu hỏi khác
 - Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-Hoàn thành 12 tuần thực hành các bài lab AWS, xuất bản các bài blog kỹ thuật và tự tay xây dựng trang web báo cáo thực tập tĩnh từ đầu, đồng thời kết nối được với nhiều anh em kỹ thuật và kỹ sư tại các sự kiện cộng đồng AWS trực tiếp ở TP. Hồ Chí Minh.
+Hoàn thành 13 tuần thực hành các bài lab AWS, xuất bản các bài blog kỹ thuật và tự tay xây dựng trang web báo cáo thực tập tĩnh từ đầu, đồng thời kết nối được với nhiều anh em kỹ thuật và kỹ sư tại các sự kiện cộng đồng AWS trực tiếp ở TP. Hồ Chí Minh.
 
 - Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
 Cung cấp hướng dẫn rõ ràng hơn ngay từ đầu về mốc chốt thời gian viết worklog tương ứng với hạn nộp workshop, cũng như tổ chức thêm các buổi rà soát nhỏ (mini-checkpoints) hoặc góp ý chéo về kiến trúc/mã nguồn trước hạn nộp cuối cùng sẽ giúp thực tập sinh quản lý giai đoạn nước rút thuận lợi hơn.
