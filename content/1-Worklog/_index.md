@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog documents my 12-week internship journey in the **First Cloud Journey (FCJ)** program. Over the course of three months, I progressed from learning core AWS cloud fundamentals and networking to building serverless, containerized, and AI-integrated architectures, culminating in a final capstone project and technical blog publications.
+This worklog documents my 13-week internship journey in the **First Cloud Journey (FCJ)** program. Over the course of three months, I progressed from learning core AWS cloud fundamentals and networking to building serverless, containerized, and AI-integrated architectures, culminating in a final capstone project and technical blog publications.
 
 ### Weekly Progress
 
@@ -32,4 +32,6 @@ This worklog documents my 12-week internship journey in the **First Cloud Journe
 
 **Week 11:** [Capstone Project – AI workflow integration, security hardening, and performance testing](1.11-week11/)
 
-**Week 12:** [Finalizing the capstone project, writing technical blogs, and preparing the final presentation](1.12-week12/)
+**Week 12:** [Consolidating AWS knowledge, writing technical blogs, and organizing workshop documentation](1.12-week12/)
+
+**Week 13:** [Finalizing the internship report, verifying deployments, and delivering the final presentation](1.13-week13/)

@@ -11,7 +11,7 @@ pre: " <b> 1.11. </b> "
 * Learn the basics of containers and Docker.
 * Understand what Amazon Elastic Container Registry (Amazon ECR) and Amazon Elastic Container Service (Amazon ECS) do.
 * Practice building, saving, and launching containerized apps on AWS.
-Understand why containers are helpful when deploying apps in the cloud.
+* Understand why containers are helpful when deploying apps in the cloud.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |

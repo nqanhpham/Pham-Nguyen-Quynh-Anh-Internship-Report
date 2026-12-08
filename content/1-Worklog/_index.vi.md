@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Nhật ký công việc này ghi lại hành trình thực tập 12 tuần của mình trong chương trình **First Cloud Journey (FCJ)**. Trong suốt ba tháng, mình đã đi từ việc nắm vững các kiến thức nền tảng về điện toán đám mây AWS và mạng (networking) đến xây dựng các kiến trúc serverless, container và tích hợp AI, hoàn thiện với dự án cuối khóa (capstone project) cùng các bài viết blog kỹ thuật.
+Nhật ký công việc này ghi lại hành trình thực tập 13 tuần của mình trong chương trình **First Cloud Journey (FCJ)**. Trong suốt ba tháng, mình đã đi từ việc nắm vững các kiến thức nền tảng về điện toán đám mây AWS và mạng (networking) đến xây dựng các kiến trúc serverless, container và tích hợp AI, hoàn thiện với dự án cuối khóa (capstone project) cùng các bài viết blog kỹ thuật.
 
 ### Tiến độ hằng tuần
 
@@ -32,4 +32,6 @@ Nhật ký công việc này ghi lại hành trình thực tập 12 tuần của
 
 **Tuần 11:** [Dự án cuối khóa – Tích hợp luồng xử lý AI, tăng cường bảo mật và kiểm thử hiệu năng](1.11-week11/)
 
-**Tuần 12:** [Hoàn thiện dự án cuối khóa, viết các bài blog kỹ thuật và chuẩn bị thuyết trình tổng kết](1.12-week12/)
+**Tuần 12:** [Hệ thống hóa kiến thức AWS, viết các bài blog kỹ thuật và sắp xếp tài liệu workshop](1.12-week12/)
+
+**Tuần 13:** [Hoàn thiện báo cáo thực tập, kiểm tra triển khai website và thuyết trình tổng kết](1.13-week13/)
