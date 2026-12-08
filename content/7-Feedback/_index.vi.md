@@ -44,7 +44,7 @@ Chắc chắn là có. FCAJ mang đến một lộ trình thực tế, rõ ràng
 Bổ sung một buổi hỏi đáp ngắn hoặc phiên tư vấn kiến trúc (architecture clinic) vào giữa kỳ để thực tập sinh nhận được góp ý trực tiếp về đề xuất workshop cũng như cách thiết lập bảo mật và chi phí trên AWS trước khi bước vào giai đoạn triển khai toàn diện sẽ rất hữu ích.
 
 - Bạn có muốn tiếp tục chương trình này trong tương lai?
-Có. Ngay cả sau khi hoàn thành kỳ thực tập 12 tuần, tôi vẫn mong muốn tiếp tục hoạt động tích cực trong cộng đồng AWS Study Group, duy trì việc xây dựng và chia sẻ các bài viết kỹ thuật, cũng như tham gia các sự kiện hoặc lộ trình chuyên sâu hơn trong tương lai.
+Có. Ngay cả sau khi hoàn thành kỳ thực tập 13 tuần, tôi vẫn mong muốn tiếp tục hoạt động tích cực trong cộng đồng AWS Study Group, duy trì việc xây dựng và chia sẻ các bài viết kỹ thuật, cũng như tham gia các sự kiện hoặc lộ trình chuyên sâu hơn trong tương lai.
 
 - Góp ý khác (tự do chia sẻ):
 Xin gửi lời cảm ơn chân thành đến Ban tổ chức FCAJ, các anh chị mentor và cộng đồng AWS Study Group đã tạo nên một hành trình học tập vô cùng giá trị và truyền cảm hứng. Chương trình không chỉ củng cố nền tảng kỹ thuật điện toán đám mây của tôi mà còn định hình lại tư duy của tôi về độ tin cậy khi vận hành thực tế, tính bảo mật và tinh thần tự hoàn thiện bản thân không ngừng.
