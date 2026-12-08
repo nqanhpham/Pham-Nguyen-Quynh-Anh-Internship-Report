@@ -12,7 +12,7 @@ pre: " <b> 4.1. </b> "
 
 - Follow the AWS Cloud & AI Day 2026 keynote and sessions via the Ho Chi Minh City Watch Party hosted by the AWS Study Group community
 - Explore emerging themes in Agentic AI, data foundations, and enterprise cloud infrastructure modernization
-- Exchange practical perspectives with builders, developers, and Solution Architects on moving AI Agents from POC to production and optimizing cloud costs
+- Exchange practical perspectives with builders, developers, and Solution Architects on moving AI Agents from a proof of concept (POC) to production and optimizing cloud costs
 
 ### Key Highlights
 
